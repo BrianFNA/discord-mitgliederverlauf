@@ -178,6 +178,8 @@ def build_facts():
     These need per-message data that only exists in activity.db, so they are
     computed here. All other facts (voice, daily totals, members) are computed
     in the browser from the other JSON exports (aktivitaet/facts.js).
+    Every fact carries a "more" object with a top-10 table for the detail view:
+    {"note": str, "head": [col, ...], "rows": [{"u": user_id, "c": [cell, ...]}, ...]}.
     Only known members are named, consistent with build_export().
     """
     con = sqlite3.connect(DB_PATH)
@@ -189,108 +191,169 @@ def build_facts():
 
     rows = [r for r in rows if r[0] in members]
     facts = []
+    top_n = 10
+    month_names = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
+                   "August", "September", "Oktober", "November", "Dezember"]
 
-    def add(fid, icon, title, value, detail="", user_id=None):
+    def add(fid, icon, title, value, detail, user_id, more):
         facts.append({
             "id": fid, "icon": icon, "category": "messages", "title": title,
-            "value": value, "detail": detail, "user_id": user_id,
+            "value": value, "detail": detail, "user_id": user_id, "more": more,
         })
 
     def fmt_day(d):
         return d.strftime("%d.%m.%Y")
 
     def num(n):
-        return f"{n:,}".replace(",", ".")
+        return f"{round(n):,}".replace(",", ".")
 
-    if not rows:
-        facts_out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "facts": []}
-    else:
+    def pct(a, b):
+        return f"{a / b * 100:.1f} %".replace(".", ",") if b else "0 %"
+
+    def name(uid):
+        return members[uid].removesuffix("#0")
+
+    def ranked(items, cells):
+        """items: list of (user_id or None, payload) -> numbered table rows."""
+        return [{"u": uid, "c": [f"#{i + 1}"] + cells(uid, payload)}
+                for i, (uid, payload) in enumerate(items[:top_n])]
+
+    if rows:
+        total = len(rows)
         per_user_day = Counter()
         per_user_hour = Counter()
+        per_user_month = Counter()
         per_user_days = defaultdict(set)
-        per_user_channels = defaultdict(set)
+        per_user_channels = defaultdict(Counter)
         per_user_chars = Counter()
         per_user_count = Counter()
         per_channel = Counter()
-        per_user_month = Counter()
+        channel_writers = defaultdict(set)
         early = Counter()
-        longest = None
+        longest = []
 
         for uid, channel, length, ts in rows:
             lt = _to_local(ts)
             day = lt.date()
+            length = length or 0
             per_user_day[(uid, day)] += 1
             per_user_hour[(uid, lt.strftime("%Y-%m-%d %H"))] += 1
+            per_user_month[(uid, lt.strftime("%Y-%m"))] += 1
             per_user_days[uid].add(day)
-            per_user_channels[uid].add(channel)
-            per_user_chars[uid] += length or 0
+            per_user_channels[uid][channel] += 1
+            per_user_chars[uid] += length
             per_user_count[uid] += 1
             per_channel[channel] += 1
-            per_user_month[(uid, lt.strftime("%Y-%m"))] += 1
+            channel_writers[channel].add(uid)
             if 5 <= lt.hour < 8:
                 early[uid] += 1
-            if longest is None or (length or 0) > longest[2]:
-                longest = (uid, channel, length or 0, lt)
+            longest.append((length, uid, channel, lt))
 
-        (uid, day), cnt = per_user_day.most_common(1)[0]
+        # Most messages by one person in one day
+        items = [(uid, (day, cnt)) for (uid, day), cnt in per_user_day.most_common(top_n)]
+        uid, (day, cnt) = items[0]
         add("msg_user_day", "🔥", "Meiste Nachrichten einer Person an einem Tag",
-            f"{num(cnt)} Nachrichten", f"{members[uid]} am {fmt_day(day)}", uid)
+            f"{num(cnt)} Nachrichten", f"{name(uid)} am {fmt_day(day)}", uid,
+            {"head": ["#", "Person", "Tag", "Nachrichten"],
+             "rows": ranked(items, lambda u, p: [name(u), fmt_day(p[0]), num(p[1])])})
 
-        (uid, hour), cnt = per_user_hour.most_common(1)[0]
-        add("msg_user_hour", "⚡", "Schnellste Tastatur",
-            f"{num(cnt)} Nachrichten in einer Stunde",
-            f"{members[uid]} am {hour[8:10]}.{hour[5:7]}.{hour[:4]} zwischen {hour[11:13]} und {int(hour[11:13]) + 1:02d} Uhr", uid)
+        # Most messages by one person in one hour
+        def hour_label(h):
+            return f"{h[8:10]}.{h[5:7]}.{h[:4]}, {h[11:13]}–{int(h[11:13]) + 1:02d} Uhr"
+        items = [(uid, (hour, cnt)) for (uid, hour), cnt in per_user_hour.most_common(top_n)]
+        uid, (hour, cnt) = items[0]
+        add("msg_user_hour", "⚡", "Schnellste Tastatur", f"{num(cnt)} Nachrichten in einer Stunde",
+            f"{name(uid)} am {hour_label(hour)}", uid,
+            {"head": ["#", "Person", "Stunde", "Nachrichten"],
+             "rows": ranked(items, lambda u, p: [name(u), hour_label(p[0]), num(p[1])])})
 
-        uid, channel, length, lt = longest
-        add("msg_longest", "📜", "Längste Nachricht", f"{num(length)} Zeichen",
-            f"{members[uid]} in #{channel} am {fmt_day(lt)}", uid)
-
-        avg = {u: per_user_chars[u] / c for u, c in per_user_count.items() if c >= 100}
-        if avg:
-            uid = max(avg, key=avg.get)
-            add("msg_avg_len", "✍️", "Schreibt die längsten Nachrichten",
-                f"Ø {avg[uid]:.0f} Zeichen", f"{members[uid]} (ab 100 Nachrichten)", uid)
-            uid = min(avg, key=avg.get)
-            add("msg_short", "💨", "Fasst sich am kürzesten",
-                f"Ø {avg[uid]:.0f} Zeichen", f"{members[uid]} (ab 100 Nachrichten)", uid)
-
-        channel, cnt = per_channel.most_common(1)[0]
-        add("msg_channel", "#️⃣", "Beliebtester Text-Channel", f"#{channel}",
-            f"{num(cnt)} Nachrichten ({cnt / len(rows) * 100:.0f} % aller Nachrichten)")
-
-        (uid, month), cnt = per_user_month.most_common(1)[0]
-        month_names = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
-                       "August", "September", "Oktober", "November", "Dezember"]
+        # Most messages by one person in one month
+        def month_label(m):
+            return f"{month_names[int(m[5:]) - 1]} {m[:4]}"
+        items = [(uid, (month, cnt)) for (uid, month), cnt in per_user_month.most_common(top_n)]
+        uid, (month, cnt) = items[0]
         add("msg_user_month", "📝", "Meiste Nachrichten einer Person in einem Monat",
-            f"{num(cnt)} Nachrichten", f"{members[uid]} im {month_names[int(month[5:]) - 1]} {month[:4]}", uid)
+            f"{num(cnt)} Nachrichten", f"{name(uid)} im {month_label(month)}", uid,
+            {"head": ["#", "Person", "Monat", "Nachrichten"],
+             "rows": ranked(items, lambda u, p: [name(u), month_label(p[0]), num(p[1])])})
+
+        # Longest single messages
+        longest.sort(key=lambda x: -x[0])
+        items = [(uid, (length, channel, lt)) for length, uid, channel, lt in longest[:top_n]]
+        uid, (length, channel, lt) = items[0]
+        add("msg_longest", "📜", "Längste Nachricht", f"{num(length)} Zeichen",
+            f"{name(uid)} in #{channel} am {fmt_day(lt)}", uid,
+            {"head": ["#", "Person", "Zeichen", "Channel", "Datum"],
+             "rows": ranked(items, lambda u, p: [name(u), num(p[0]), f"#{p[1]}", fmt_day(p[2])])})
+
+        # Average message length (at least 100 messages)
+        avg = sorted(((u, per_user_chars[u] / c) for u, c in per_user_count.items() if c >= 100),
+                     key=lambda x: -x[1])
+        if avg:
+            note = "Nur Personen mit mindestens 100 Nachrichten."
+            head = ["#", "Person", "Ø Zeichen", "Nachrichten"]
+            cells = lambda u, a: [name(u), f"{a:.0f}", num(per_user_count[u])]
+            uid, a = avg[0]
+            add("msg_avg_len", "✍️", "Schreibt die längsten Nachrichten", f"Ø {a:.0f} Zeichen",
+                f"{name(uid)} (ab 100 Nachrichten)", uid,
+                {"note": note, "head": head, "rows": ranked(avg, cells)})
+            shortest = avg[::-1]
+            uid, a = shortest[0]
+            add("msg_short", "💨", "Fasst sich am kürzesten", f"Ø {a:.0f} Zeichen",
+                f"{name(uid)} (ab 100 Nachrichten)", uid,
+                {"note": note, "head": head, "rows": ranked(shortest, cells)})
+
+        # Channels
+        items = [(None, (ch, cnt)) for ch, cnt in per_channel.most_common()]
+        ch, cnt = items[0][1]
+        add("msg_channel", "#️⃣", "Beliebtester Text-Channel", f"#{ch}",
+            f"{num(cnt)} Nachrichten ({pct(cnt, total)} aller Nachrichten)", None,
+            {"head": ["#", "Channel", "Nachrichten", "Anteil", "Schreibende"],
+             "rows": ranked(items, lambda u, p: [f"#{p[0]}", num(p[1]), pct(p[1], total), num(len(channel_writers[p[0]]))])})
+
+        # Early birds
         if early:
-            uid, cnt = early.most_common(1)[0]
-            add("msg_early", "🌅", "Frühaufsteher", members[uid],
-                f"{num(cnt)} Nachrichten zwischen 5 und 8 Uhr", uid)
+            items = early.most_common(top_n)
+            uid, cnt = items[0]
+            add("msg_early", "🌅", "Frühaufsteher", name(uid),
+                f"{num(cnt)} Nachrichten zwischen 5 und 8 Uhr", uid,
+                {"head": ["#", "Person", "Nachrichten 5–8 Uhr", "Anteil an eigenen"],
+                 "rows": ranked(items, lambda u, c: [name(u), num(c), pct(c, per_user_count[u])])})
 
-        streaks = {u: _longest_streak(days) for u, days in per_user_days.items()}
-        uid = max(streaks, key=lambda u: streaks[u][0])
-        length, start, end = streaks[uid]
+        # Longest writing streak per person
+        streaks = sorted(((u, _longest_streak(days)) for u, days in per_user_days.items()),
+                         key=lambda x: -x[1][0])
+        uid, (length, start, end) = streaks[0]
         add("msg_streak", "📆", "Längste Schreib-Serie", f"{length} Tage am Stück",
-            f"{members[uid]} vom {fmt_day(start)} bis {fmt_day(end)}", uid)
+            f"{name(uid)} vom {fmt_day(start)} bis {fmt_day(end)}", uid,
+            {"note": "Pro Person die längste Serie aufeinanderfolgender Tage mit mindestens einer Nachricht.",
+             "head": ["#", "Person", "Tage", "Zeitraum"],
+             "rows": ranked(streaks, lambda u, s: [name(u), num(s[0]), f"{fmt_day(s[1])} – {fmt_day(s[2])}"])})
 
-        uid = max(per_user_channels, key=lambda u: len(per_user_channels[u]))
-        add("msg_channels", "🧭", "Überall unterwegs", members[uid],
-            f"hat in {len(per_user_channels[uid])} verschiedenen Text-Channels geschrieben", uid)
+        # Most different channels
+        explorers = sorted(per_user_channels.items(), key=lambda x: -len(x[1]))
+        uid, chans = explorers[0]
+        add("msg_channels", "🧭", "Überall unterwegs", name(uid),
+            f"hat in {len(chans)} verschiedenen Text-Channels geschrieben", uid,
+            {"head": ["#", "Person", "Channels", "Lieblings-Channel"],
+             "rows": ranked(explorers, lambda u, c: [name(u), num(len(c)), f"#{c.most_common(1)[0][0]}"])})
 
-        uid, channel, length, ts = rows[0]
-        add("msg_first", "🥚", "Die allererste Nachricht", members[uid],
-            f"in #{channel} am {fmt_day(_to_local(ts))}", uid)
+        # First messages ever
+        items = [(uid, (channel, _to_local(ts))) for uid, channel, _, ts in rows[:top_n]]
+        uid, (channel, lt) = items[0]
+        add("msg_first", "🥚", "Die allererste Nachricht", name(uid),
+            f"in #{channel} am {fmt_day(lt)}", uid,
+            {"head": ["#", "Person", "Channel", "Zeitpunkt"],
+             "rows": ranked(items, lambda u, p: [name(u), f"#{p[0]}", p[1].strftime("%d.%m.%Y, %H:%M")])})
 
-        facts_out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "facts": facts}
+    facts_out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "facts": facts}
 
     os.makedirs(os.path.dirname(FACTS_OUT_PATH), exist_ok=True)
     with open(FACTS_OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(facts_out, f, ensure_ascii=False, indent=2)
 
-    print(f"Fakten geschrieben nach {FACTS_OUT_PATH} ({len(facts_out['facts'])} Nachrichten-Fakten).")
+    print(f"Fakten geschrieben nach {FACTS_OUT_PATH} ({len(facts)} Nachrichten-Fakten).")
     return facts_out
-
 
 def push_to_github():
     timestamp = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
