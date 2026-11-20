@@ -74,6 +74,14 @@
     return (name || "Unbekannt").replace(/#0$/, "");
   }
 
+  // Known genders for titles like "König" / "Königin"; everyone else gets the neutral form.
+  const GENDER = { brian_fna: "m", ellen2511: "f" };
+
+  function title(user, male, female, neutral) {
+    const g = user && GENDER[cleanName(user.username).toLowerCase()];
+    return g === "m" ? male : g === "f" ? female : neutral;
+  }
+
   function maxBy(items, fn) {
     let best = null;
     let bestVal = -Infinity;
@@ -134,86 +142,146 @@
         end: parseUtc(s.left_at).getTime(),
         loc: local(s.joined_at),
       }));
-
-      const longest = maxBy(enriched, (s) => s.duration_seconds);
-      add("voice", "🏆", "Längste Voice-Session", dur(longest.duration_seconds),
-        `${nameOf(longest.user_id)} in „${longest.channel_name}“ am ${dayStr(longest.loc.day)}`, longest.user_id);
-
-      const topVoice = maxBy(users, (u) => u.voice_seconds);
-      if (topVoice && data.total_voice_seconds) {
-        add("voice", "🎤", "Voice-König:in", cleanName(topVoice.username),
-          `${hours(topVoice.voice_seconds)} insgesamt – ${(topVoice.voice_seconds / data.total_voice_seconds * 100).toFixed(0)} % aller Voice-Zeit`,
-          topVoice.user_id);
-      }
-
-      const userDay = new Map();
-      const userSessions = new Map();
-      const userDays = new Map();
-      const userChannels = new Map();
-      const shortOnes = new Map();
-      const nightVoice = new Map();
-      const channelTime = new Map();
-      const hourTime = new Array(24).fill(0);
-      const weekdayTime = new Array(7).fill(0);
-      for (const s of enriched) {
-        addTo(userDay, `${s.user_id}|${s.loc.day}`, s.duration_seconds);
-        addTo(userSessions, s.user_id, 1);
-        if (!userDays.has(s.user_id)) userDays.set(s.user_id, new Set());
-        userDays.get(s.user_id).add(s.loc.day);
-        if (!userChannels.has(s.user_id)) userChannels.set(s.user_id, new Set());
-        userChannels.get(s.user_id).add(s.channel_name);
-        if (s.duration_seconds < 60) addTo(shortOnes, s.user_id, 1);
-        if (s.loc.hour < 5) addTo(nightVoice, s.user_id, s.duration_seconds);
-        addTo(channelTime, s.channel_name, s.duration_seconds);
-        hourTime[s.loc.hour] += s.duration_seconds;
-        weekdayTime[s.loc.weekday] += s.duration_seconds;
-      }
-
-      const [udKey, udSecs] = topEntry(userDay);
-      const [udUser, udDay] = udKey.split("|");
-      add("voice", "📞", "Meiste Voice-Zeit einer Person an einem Tag", dur(udSecs),
-        `${nameOf(udUser)} am ${dayStr(udDay)}`, udUser);
-
-      const [sessUser, sessCount] = topEntry(userSessions);
-      add("voice", "🔁", "Meiste Voice-Sessions", `${num(sessCount)} Sessions`, nameOf(sessUser), sessUser);
-
-      const [chan, chanSecs] = topEntry(channelTime);
-      add("voice", "🛋️", "Beliebtester Voice-Channel", chan,
-        `${hours(chanSecs)} – ${(chanSecs / data.total_voice_seconds * 100).toFixed(0)} % der gesamten Voice-Zeit`);
-
-      // Max number of people in voice at the same time (whole server / one channel)
-      function peak(list) {
-        const ev = [];
-        for (const s of list) { ev.push([s.start, 1]); ev.push([s.end, -1]); }
-        ev.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-        let cur = 0; let best = 0; let at = null;
-        for (const [t, d] of ev) {
-          cur += d;
-          if (cur > best) { best = cur; at = t; }
-        }
-        return { best, at };
-      }
-      const serverPeak = peak(enriched);
-      if (serverPeak.at) {
-        const l = local(new Date(serverPeak.at).toISOString());
-        add("voice", "🎉", "Volle Hütte", `${serverPeak.best} Leute gleichzeitig im Voice`,
-          `erstmals erreicht am ${dayStr(l.day)} um ${l.time} Uhr`);
-      }
-
       const byChannel = new Map();
       for (const s of enriched) {
         if (!byChannel.has(s.channel_name)) byChannel.set(s.channel_name, []);
         byChannel.get(s.channel_name).push(s);
       }
+
+      // "Company time": only the time a person shared a channel with at least one
+      // other person. Sessions where someone stayed connected alone (crashed client,
+      // missing leave event - the bot then keeps up to 24h) no longer distort records.
+      const company = new Map(); // user_id -> [[start, end, channel], ...]
       let roomPeak = { best: 0 };
       for (const [name, list] of byChannel) {
-        const p = peak(list);
-        if (p.best > roomPeak.best) roomPeak = { ...p, name };
+        const ev = [];
+        for (const s of list) { ev.push([s.start, 1, s.user_id]); ev.push([s.end, -1, s.user_id]); }
+        ev.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+        const present = new Map();
+        let prev = null;
+        for (const [t, d, uid] of ev) {
+          if (prev !== null && t > prev && present.size >= 2) {
+            for (const u of present.keys()) {
+              if (!company.has(u)) company.set(u, []);
+              const iv = company.get(u);
+              const last = iv[iv.length - 1];
+              if (last && last[1] === prev && last[2] === name) last[1] = t;
+              else iv.push([prev, t, name]);
+            }
+          }
+          const c = (present.get(uid) || 0) + d;
+          if (c > 0) present.set(uid, c); else present.delete(uid);
+          if (present.size > roomPeak.best) roomPeak = { best: present.size, at: t, name };
+          prev = t;
+        }
       }
+
+      // Longest stretch with company per person (gaps up to 2 minutes are bridged)
+      // and company time per person and calendar day (Berlin) / month.
+      const GAP = 2 * 60 * 1000;
+      let bestRun = null;
+      const userDay = new Map();
+      const userMonth = new Map();
+      for (const [uid, ivs] of company) {
+        ivs.sort((a, b) => a[0] - b[0]);
+        let run = null;
+        const merged = [];
+        for (const [a, b, ch] of ivs) {
+          if (run && a <= run.end + GAP) run.end = Math.max(run.end, b);
+          else { if (run) merged.push(run); run = { start: a, end: b, channel: ch }; }
+        }
+        if (run) merged.push(run);
+        for (const r of merged) {
+          if (!bestRun || r.end - r.start > bestRun.end - bestRun.start) bestRun = { ...r, uid };
+        }
+        // exact union (no bridging) for daily totals, split at Berlin midnight
+        let cur = null;
+        const exact = [];
+        for (const [a, b] of ivs) {
+          if (cur && a <= cur[1]) cur[1] = Math.max(cur[1], b);
+          else { if (cur) exact.push(cur); cur = [a, b]; }
+        }
+        if (cur) exact.push(cur);
+        for (let [a, b] of exact) {
+          while (a < b) {
+            const l = local(new Date(a).toISOString());
+            let next = a + ((24 - l.hour) * 60 - l.minute) * 60000 - (a % 60000);
+            while (local(new Date(next).toISOString()).day === l.day) next += 3600000;
+            while (next - 3600000 > a && local(new Date(next - 3600000).toISOString()).day !== l.day) next -= 3600000;
+            const e = Math.min(b, next);
+            addTo(userDay, `${uid}|${l.day}`, (e - a) / 1000);
+            addTo(userMonth, `${uid}|${l.day.slice(0, 7)}`, (e - a) / 1000);
+            a = e;
+          }
+        }
+      }
+
+      if (bestRun) {
+        const l = local(new Date(bestRun.start).toISOString());
+        add("voice", "🏆", "Längste Voice-Session", dur((bestRun.end - bestRun.start) / 1000),
+          `${nameOf(bestRun.uid)} in „${bestRun.channel}“ ab ${dayStr(l.day)}, ${l.time} Uhr – gezählt nur mit mindestens einer weiteren Person im Channel`, bestRun.uid);
+      }
+
+      const topVoice = maxBy(users, (u) => u.voice_seconds);
+      if (topVoice && data.total_voice_seconds) {
+        add("voice", "🎤", title(topVoice, "Voice-König", "Voice-Königin", "Voice-König:in"), cleanName(topVoice.username),
+          `${hours(topVoice.voice_seconds)} insgesamt – ${(topVoice.voice_seconds / data.total_voice_seconds * 100).toFixed(0)} % aller Voice-Zeit`,
+          topVoice.user_id);
+      }
+
+      const ud = topEntry(userDay);
+      if (ud) {
+        const [udUser, udDay] = ud[0].split("|");
+        add("voice", "📞", "Meiste Voice-Zeit einer Person an einem Tag", dur(ud[1]),
+          `${nameOf(udUser)} am ${dayStr(udDay)} (0–24 Uhr, nur Zeit mit anderen im Channel)`, udUser);
+      }
+
+      const um = topEntry(userMonth);
+      if (um) {
+        const [umUser, umMonth] = um[0].split("|");
+        add("voice", "🗣️", "Gesprächigster Monat einer Person", hours(um[1]),
+          `${nameOf(umUser)} im ${MONTHS[+umMonth.slice(5) - 1]} ${umMonth.slice(0, 4)}`, umUser);
+      }
+
+      const userSessions = new Map();
+      const userDays = new Map();
+      const channelTime = new Map();
+      const hourCount = new Array(24).fill(0);
+      const weekdayTime = new Array(7).fill(0);
+      const thisYear = String(local(new Date().toISOString()).year);
+      const yearVoice = new Map();
+      for (const s of enriched) {
+        addTo(channelTime, s.channel_name, s.duration_seconds);
+        weekdayTime[s.loc.weekday] += s.duration_seconds;
+        if (String(s.loc.year) === thisYear) addTo(yearVoice, s.user_id, s.duration_seconds);
+        if (s.duration_seconds < 60) continue;
+        addTo(userSessions, s.user_id, 1);
+        hourCount[s.loc.hour]++;
+        if (!userDays.has(s.user_id)) userDays.set(s.user_id, new Set());
+        userDays.get(s.user_id).add(s.loc.day);
+      }
+
+      const [sessUser, sessCount] = topEntry(userSessions);
+      add("voice", "🔁", "Meiste Voice-Sessions", `${num(sessCount)} Sessions`, `${nameOf(sessUser)} (ab 1 Minute)`, sessUser);
+
+      const [regular, regDays] = maxBy([...userDays], ([, set]) => set.size);
+      add("voice", "🏠", "Stammgast", nameOf(regular),
+        `an ${num(regDays.size)} verschiedenen Tagen im Voice`, regular);
+
+      const star = topEntry(yearVoice);
+      if (star) {
+        add("voice", "🌟", `Voice-Star ${thisYear}`, nameOf(star[0]),
+          `${hours(star[1])} im Voice seit Jahresbeginn`, star[0]);
+      }
+
+      const [chan, chanSecs] = topEntry(channelTime);
+      add("voice", "🛋️", "Beliebtester Voice-Channel", chan,
+        `${hours(chanSecs)} – ${(chanSecs / data.total_voice_seconds * 100).toFixed(0)} % der gesamten Voice-Zeit`);
+
       if (roomPeak.at) {
         const l = local(new Date(roomPeak.at).toISOString());
-        add("voice", "🗣️", "Größte Runde in einem Channel", `${roomPeak.best} Leute`,
-          `in „${roomPeak.name}“ am ${dayStr(l.day)}`);
+        add("voice", "🎉", "Größte Runde", `${roomPeak.best} Leute gleichzeitig`,
+          `in „${roomPeak.name}“ am ${dayStr(l.day)} um ${l.time} Uhr`);
       }
 
       // Best duo: most time spent together in the same channel
@@ -248,34 +316,18 @@
       add("voice", "📆", "Längste Voice-Serie", `${streak.len} Tage am Stück`,
         `${nameOf(streakUser)} vom ${numToDayStr(streak.start)} bis ${numToDayStr(streak.end)}`, streakUser);
 
-      const night = topEntry(nightVoice);
-      if (night) {
-        add("voice", "🌙", "Voice-Nachteule", nameOf(night[0]),
-          `${hours(night[1])} in Sessions, die zwischen 0 und 5 Uhr begonnen haben`, night[0]);
-      }
-
       const real = enriched.filter((s) => s.duration_seconds >= 60);
       const avg = real.reduce((sum, s) => sum + s.duration_seconds, 0) / Math.max(1, real.length);
       add("voice", "⏱️", "Durchschnittliche Voice-Session", dur(avg),
-        `über ${num(real.length)} Sessions (ab 1 Minute)`);
-
-      const shorty = topEntry(shortOnes);
-      if (shorty) {
-        add("voice", "👋", "Nur kurz reingeschaut", nameOf(shorty[0]),
-          `${num(shorty[1])} Voice-Besuche unter einer Minute`, shorty[0]);
-      }
-
-      const explorer = maxBy([...userChannels], ([, set]) => set.size);
-      add("voice", "🧭", "Channel-Hopper", nameOf(explorer[0]),
-        `war in ${explorer[1].size} verschiedenen Voice-Channels`, explorer[0]);
+        `über ${num(real.length)} Sessions ab 1 Minute`);
 
       const first = enriched.reduce((a, b) => (a.start <= b.start ? a : b));
       add("voice", "🥇", "Die allererste Voice-Session", nameOf(first.user_id),
         `in „${first.channel_name}“ am ${dayStr(first.loc.day)} um ${first.loc.time} Uhr`, first.user_id);
 
-      const primeHour = hourTime.indexOf(Math.max(...hourTime));
+      const primeHour = hourCount.indexOf(Math.max(...hourCount));
       add("voice", "🕗", "Voice-Primetime", `${String(primeHour).padStart(2, "0")}–${String((primeHour + 1) % 24).padStart(2, "0")} Uhr`,
-        "die Stunde, in der die meisten Voice-Sessions starten (nach Dauer gewichtet)");
+        "in dieser Stunde starten die meisten Voice-Sessions");
 
       const wd = weekdayTime.indexOf(Math.max(...weekdayTime));
       add("voice", "📅", "Liebster Voice-Wochentag", WEEKDAYS[wd],
@@ -293,16 +345,34 @@
     if (days.length) {
       const maxVoiceDay = maxBy(days, (d) => d[2]);
       add("voice", "🔊", "Voice-Rekordtag des Servers", dur(maxVoiceDay[2]),
-        `am ${dayStr(maxVoiceDay[0])} – alle zusammengezählt`);
+        `am ${dayStr(maxVoiceDay[0])} – die Voice-Zeit aller Personen zusammengezählt`);
 
       const months = new Map();
       for (const [d, , v] of days) addTo(months, d.slice(0, 7), v);
       const [vm, vmSecs] = topEntry(months);
       add("voice", "🗓️", "Voice-Rekordmonat", `${MONTHS[+vm.slice(5) - 1]} ${vm.slice(0, 4)}`, hours(vmSecs));
 
+      if (data.total_messages) {
+        const firstMsgDay = days.find((d) => d[1] > 0);
+        const span = Math.floor(Date.now() / 86400000) - dayToNum(firstMsgDay[0]) + 1;
+        add("messages", "💬", "Alle Nachrichten zusammen", `${num(data.total_messages)} Nachrichten`,
+          `seit dem ${dayStr(firstMsgDay[0])} – im Schnitt ${num(data.total_messages / span)} pro Tag`);
+      }
+
       const maxMsgDay = maxBy(days, (d) => d[1]);
       add("messages", "📈", "Meiste Nachrichten an einem Tag", `${num(maxMsgDay[1])} Nachrichten`,
         `am ${dayStr(maxMsgDay[0])} – der ganze Server zusammen`);
+
+      // Busiest Monday-to-Sunday week
+      const weeks = new Map();
+      for (const [d, m] of days) {
+        const n = dayToNum(d);
+        const monday = n - ((new Date(n * 86400000).getUTCDay() + 6) % 7);
+        addTo(weeks, monday, m);
+      }
+      const [wk, wkCount] = topEntry(weeks);
+      add("messages", "🚀", "Aktivste Woche", `${num(wkCount)} Nachrichten`,
+        `vom ${numToDayStr(wk)} bis ${numToDayStr(wk + 6)}`);
 
       const msgMonths = new Map();
       const msgYears = new Map();
@@ -344,31 +414,24 @@
     if (users.length && data.total_messages) {
       const sortedMsg = [...users].sort((a, b) => b.message_count - a.message_count);
       const top = sortedMsg[0];
-      add("messages", "👑", "Schreib-König:in", cleanName(top.username),
+      add("messages", "👑", title(top, "Schreib-König", "Schreib-Königin", "Schreib-König:in"), cleanName(top.username),
         `${num(top.message_count)} Nachrichten – ${(top.message_count / data.total_messages * 100).toFixed(0)} % aller Nachrichten`, top.user_id);
       const top10 = sortedMsg.slice(0, 10).reduce((s, u) => s + u.message_count, 0);
       add("messages", "🔟", "Die Top 10 schreiben…", `${(top10 / data.total_messages * 100).toFixed(0)} %`,
-        `aller Nachrichten auf dem Server`);
+        `${num(top10)} von ${num(data.total_messages)} Nachrichten auf dem Server`);
 
-      const talkers = users.filter((u) => u.voice_seconds >= 10 * 3600);
-      const talker = maxBy(talkers, (u) => u.voice_seconds / (u.message_count + 1));
-      if (talker) {
-        add("messages", "🎧", "Redet lieber als zu schreiben", cleanName(talker.username),
-          `${hours(talker.voice_seconds)} im Voice, aber ${talker.message_count ? `nur ${num(talker.message_count)} Nachrichten` : "keine einzige Nachricht"}`, talker.user_id);
-      }
-      const writers = users.filter((u) => u.voice_seconds < 3600);
-      const writer = maxBy(writers, (u) => u.message_count);
-      if (writer && writer.message_count > 0) {
-        add("messages", "⌨️", "Schreibt lieber als zu reden", cleanName(writer.username),
-          `${num(writer.message_count)} Nachrichten, aber unter einer Stunde im Voice`, writer.user_id);
-      }
+      let acc = 0; let half = 0;
+      for (const u of sortedMsg) { acc += u.message_count; half++; if (acc >= data.total_messages / 2) break; }
+      const writers = users.filter((u) => u.message_count > 0).length;
+      add("messages", "⚖️", "Die Hälfte aller Nachrichten", `von nur ${half} Personen`,
+        `von insgesamt ${num(writers)} Mitgliedern, die je etwas geschrieben haben`);
 
       // Allrounder: best combined rank in messages + voice
       const rankMsg = new Map(sortedMsg.map((u, i) => [u.user_id, i + 1]));
       const sortedVoice = [...users].sort((a, b) => b.voice_seconds - a.voice_seconds);
       const rankVoice = new Map(sortedVoice.map((u, i) => [u.user_id, i + 1]));
       const allround = maxBy(users, (u) => -(rankMsg.get(u.user_id) + rankVoice.get(u.user_id)));
-      add("members", "⭐", "Allrounder:in", cleanName(allround.username),
+      add("members", "⭐", title(allround, "Allrounder", "Allrounderin", "Allrounder:in"), cleanName(allround.username),
         `Platz ${rankMsg.get(allround.user_id)} bei Nachrichten und Platz ${rankVoice.get(allround.user_id)} im Voice`, allround.user_id);
 
       const silent = users.filter((u) => !u.message_count && !u.voice_seconds).length;
@@ -377,7 +440,16 @@
     }
 
     // ----- Members -----
-    const joined = users.filter((u) => u.joined_at).map((u) => ({ u, t: parseUtc(u.joined_at).getTime() }));
+    // data.json also lists former members. Newer exports carry an exact in_server flag;
+    // for older ones, a user whose last join/leave event (matched by name) is a leave counts as gone.
+    const lastEvent = new Map();
+    for (const e of [...(data.member_events || [])].sort((a, b) => (a.timestamp < b.timestamp ? -1 : 1))) {
+      lastEvent.set(e.username, e.event_type);
+    }
+    const inServer = (u) => (typeof u.in_server === "boolean" ? u.in_server : lastEvent.get(u.username) !== "leave");
+
+    const now = Date.now();
+    const joined = users.filter((u) => u.joined_at && inServer(u)).map((u) => ({ u, t: parseUtc(u.joined_at).getTime() }));
     if (joined.length) {
       joined.sort((a, b) => a.t - b.t);
       const oldest = joined[0].u;
@@ -386,56 +458,33 @@
       const newest = joined[joined.length - 1].u;
       add("members", "🐣", "Neuestes Mitglied", cleanName(newest.username),
         `beigetreten am ${dayStr(local(newest.joined_at).day)}`, newest.user_id);
+
+      const veterans = joined.filter((j) => now - j.t >= 3 * 365.25 * 86400000).length;
+      add("members", "🎖️", "Veteranen", `${num(veterans)} Mitglieder`,
+        `sind seit über 3 Jahren auf dem Server`);
+
+      const avgDays = joined.reduce((s, j) => s + (now - j.t), 0) / joined.length / 86400000;
+      add("members", "⏳", "Durchschnittliche Mitgliedschaft", `${num(avgDays)} Tage`,
+        `so lange sind die aktuellen Mitglieder im Schnitt schon dabei`);
     }
 
     const events = (data.member_events || []).filter((e) => e.timestamp);
     if (events.length) {
       const joinsPerDay = new Map();
       const joinsPerYear = new Map();
-      const joinsByName = new Map();
-      let joins = 0; let leaves = 0;
       for (const e of events) {
+        if (e.event_type !== "join") continue;
         const l = local(e.timestamp);
-        if (e.event_type === "join") {
-          joins++;
-          addTo(joinsPerDay, l.day, 1);
-          addTo(joinsPerYear, String(l.year), 1);
-          addTo(joinsByName, e.username, 1);
-        } else if (e.event_type === "leave") {
-          leaves++;
-        }
+        addTo(joinsPerDay, l.day, 1);
+        addTo(joinsPerYear, String(l.year), 1);
       }
       const [jd, jdCount] = topEntry(joinsPerDay);
       add("members", "🚪", "Tag mit den meisten Beitritten", `${jdCount} neue Leute`, `am ${dayStr(jd)}`);
       const [jy, jyCount] = topEntry(joinsPerYear);
       add("members", "📊", "Wachstums-Rekordjahr", jy, `${num(jyCount)} Beitritte`);
-      add("members", "⚖️", "Kommen und Gehen", `${num(joins)} Beitritte · ${num(leaves)} Austritte`,
-        `${(leaves / Math.max(1, joins) * 100).toFixed(0)} % der Beitritte endeten (bisher) wieder mit einem Austritt`);
-
-      const boomerang = topEntry(joinsByName);
-      if (boomerang && boomerang[1] > 1) {
-        const u = byName.get(boomerang[0]);
-        add("members", "🪃", "Bumerang", cleanName(boomerang[0]),
-          `ist ${boomerang[1]}× beigetreten`, u && u.user_id);
-      }
-
-      // Shortest stay: a join followed by a leave of the same user
-      const lastJoin = new Map();
-      let shortest = null;
-      for (const e of [...events].sort((a, b) => parseUtc(a.timestamp) - parseUtc(b.timestamp))) {
-        const t = parseUtc(e.timestamp).getTime();
-        if (e.event_type === "join") lastJoin.set(e.username, t);
-        else if (e.event_type === "leave" && lastJoin.has(e.username)) {
-          const stay = (t - lastJoin.get(e.username)) / 1000;
-          if (stay >= 0 && (!shortest || stay < shortest.stay)) shortest = { name: e.username, stay, t };
-          lastJoin.delete(e.username);
-        }
-      }
-      if (shortest) {
-        const short = shortest.stay < 60 ? `${Math.round(shortest.stay)} Sekunden` : dur(shortest.stay);
-        add("members", "💨", "Kürzester Besuch", short,
-          `${cleanName(shortest.name)} – rein und wieder raus am ${dayStr(local(new Date(shortest.t).toISOString()).day)}`);
-      }
+      const thisYear = String(local(new Date().toISOString()).year);
+      add("members", "🆕", `Neuzugänge ${thisYear}`, `${num(joinsPerYear.get(thisYear) || 0)} Leute`,
+        `sind seit Jahresbeginn neu dazugekommen`);
     }
 
     return facts;

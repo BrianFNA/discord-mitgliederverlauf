@@ -44,7 +44,14 @@ def build_export():
         con,
         "SELECT username, event_type, timestamp FROM member_events ORDER BY timestamp ASC"
     )
+    # A user whose latest join/leave event is a leave is no longer on the server
+    # (the members table keeps former members too).
+    last_events = con.execute(
+        "SELECT user_id, event_type FROM member_events e WHERE timestamp = "
+        "(SELECT MAX(timestamp) FROM member_events WHERE user_id = e.user_id)"
+    ).fetchall()
     con.close()
+    left_ids = {uid for uid, ev in last_events if ev == "leave"}
 
     member_map = {m["user_id"]: m for m in members}
     msg_map = {r["user_id"]: r["cnt"] for r in msg_counts}
@@ -63,6 +70,7 @@ def build_export():
             "message_count": msg_map.get(uid, 0),
             "voice_seconds": voice_map.get(uid, 0),
             "joined_at": m.get("joined_at"),
+            "in_server": uid not in left_ids,
         })
 
     export = {
@@ -204,7 +212,7 @@ def build_facts():
         per_user_chars = Counter()
         per_user_count = Counter()
         per_channel = Counter()
-        night = Counter()
+        per_user_month = Counter()
         early = Counter()
         longest = None
 
@@ -218,9 +226,8 @@ def build_facts():
             per_user_chars[uid] += length or 0
             per_user_count[uid] += 1
             per_channel[channel] += 1
-            if 0 <= lt.hour < 5:
-                night[uid] += 1
-            elif 5 <= lt.hour < 8:
+            per_user_month[(uid, lt.strftime("%Y-%m"))] += 1
+            if 5 <= lt.hour < 8:
                 early[uid] += 1
             if longest is None or (length or 0) > longest[2]:
                 longest = (uid, channel, length or 0, lt)
@@ -251,10 +258,11 @@ def build_facts():
         add("msg_channel", "#️⃣", "Beliebtester Text-Channel", f"#{channel}",
             f"{num(cnt)} Nachrichten ({cnt / len(rows) * 100:.0f} % aller Nachrichten)")
 
-        if night:
-            uid, cnt = night.most_common(1)[0]
-            add("msg_night", "🦉", "Nachteule", members[uid],
-                f"{num(cnt)} Nachrichten zwischen 0 und 5 Uhr", uid)
+        (uid, month), cnt = per_user_month.most_common(1)[0]
+        month_names = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
+                       "August", "September", "Oktober", "November", "Dezember"]
+        add("msg_user_month", "📝", "Meiste Nachrichten einer Person in einem Monat",
+            f"{num(cnt)} Nachrichten", f"{members[uid]} im {month_names[int(month[5:]) - 1]} {month[:4]}", uid)
         if early:
             uid, cnt = early.most_common(1)[0]
             add("msg_early", "🌅", "Frühaufsteher", members[uid],
