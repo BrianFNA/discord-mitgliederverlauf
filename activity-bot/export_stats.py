@@ -11,12 +11,16 @@ import json
 import os
 import subprocess
 import sqlite3
+from collections import Counter, defaultdict
+from zoneinfo import ZoneInfo
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "activity.db")
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_PATH = os.path.join(REPO_ROOT, "aktivitaet", "data.json")
 VOICELOG_OUT_PATH = os.path.join(REPO_ROOT, "aktivitaet", "voicelog.json")
 DAILY_OUT_PATH = os.path.join(REPO_ROOT, "aktivitaet", "daily.json")
+FACTS_OUT_PATH = os.path.join(REPO_ROOT, "aktivitaet", "facts.json")
+LOCAL_TZ = ZoneInfo("Europe/Berlin")
 
 
 def fetch_all(con, query):
@@ -138,11 +142,153 @@ def build_daily():
     return daily
 
 
+def _to_local(ts):
+    """Stored timestamps are naive UTC ISO strings -> aware Europe/Berlin datetime."""
+    dt = datetime.datetime.fromisoformat(ts.replace("Z", ""))
+    return dt.replace(tzinfo=datetime.timezone.utc).astimezone(LOCAL_TZ)
+
+
+def _longest_streak(dates):
+    """Longest run of consecutive calendar days -> (length, first_day, last_day)."""
+    best = (0, None, None)
+    run_start = prev = None
+    for d in sorted(dates):
+        if prev is not None and (d - prev).days == 1:
+            pass
+        else:
+            run_start = d
+        length = (d - run_start).days + 1
+        if length > best[0]:
+            best = (length, run_start, d)
+        prev = d
+    return best
+
+
+def build_facts():
+    """Message-based facts for the "Fakten" tab.
+
+    These need per-message data that only exists in activity.db, so they are
+    computed here. All other facts (voice, daily totals, members) are computed
+    in the browser from the other JSON exports (aktivitaet/facts.js).
+    Only known members are named, consistent with build_export().
+    """
+    con = sqlite3.connect(DB_PATH)
+    members = {r[0]: r[1] for r in con.execute("SELECT user_id, username FROM members")}
+    rows = con.execute(
+        "SELECT user_id, channel_name, char_length, timestamp FROM messages ORDER BY timestamp ASC"
+    ).fetchall()
+    con.close()
+
+    rows = [r for r in rows if r[0] in members]
+    facts = []
+
+    def add(fid, icon, title, value, detail="", user_id=None):
+        facts.append({
+            "id": fid, "icon": icon, "category": "messages", "title": title,
+            "value": value, "detail": detail, "user_id": user_id,
+        })
+
+    def fmt_day(d):
+        return d.strftime("%d.%m.%Y")
+
+    def num(n):
+        return f"{n:,}".replace(",", ".")
+
+    if not rows:
+        facts_out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "facts": []}
+    else:
+        per_user_day = Counter()
+        per_user_hour = Counter()
+        per_user_days = defaultdict(set)
+        per_user_channels = defaultdict(set)
+        per_user_chars = Counter()
+        per_user_count = Counter()
+        per_channel = Counter()
+        night = Counter()
+        early = Counter()
+        longest = None
+
+        for uid, channel, length, ts in rows:
+            lt = _to_local(ts)
+            day = lt.date()
+            per_user_day[(uid, day)] += 1
+            per_user_hour[(uid, lt.strftime("%Y-%m-%d %H"))] += 1
+            per_user_days[uid].add(day)
+            per_user_channels[uid].add(channel)
+            per_user_chars[uid] += length or 0
+            per_user_count[uid] += 1
+            per_channel[channel] += 1
+            if 0 <= lt.hour < 5:
+                night[uid] += 1
+            elif 5 <= lt.hour < 8:
+                early[uid] += 1
+            if longest is None or (length or 0) > longest[2]:
+                longest = (uid, channel, length or 0, lt)
+
+        (uid, day), cnt = per_user_day.most_common(1)[0]
+        add("msg_user_day", "🔥", "Meiste Nachrichten einer Person an einem Tag",
+            f"{num(cnt)} Nachrichten", f"{members[uid]} am {fmt_day(day)}", uid)
+
+        (uid, hour), cnt = per_user_hour.most_common(1)[0]
+        add("msg_user_hour", "⚡", "Schnellste Tastatur",
+            f"{num(cnt)} Nachrichten in einer Stunde",
+            f"{members[uid]} am {hour[8:10]}.{hour[5:7]}.{hour[:4]} zwischen {hour[11:13]} und {int(hour[11:13]) + 1:02d} Uhr", uid)
+
+        uid, channel, length, lt = longest
+        add("msg_longest", "📜", "Längste Nachricht", f"{num(length)} Zeichen",
+            f"{members[uid]} in #{channel} am {fmt_day(lt)}", uid)
+
+        avg = {u: per_user_chars[u] / c for u, c in per_user_count.items() if c >= 100}
+        if avg:
+            uid = max(avg, key=avg.get)
+            add("msg_avg_len", "✍️", "Schreibt die längsten Nachrichten",
+                f"Ø {avg[uid]:.0f} Zeichen", f"{members[uid]} (ab 100 Nachrichten)", uid)
+            uid = min(avg, key=avg.get)
+            add("msg_short", "💨", "Fasst sich am kürzesten",
+                f"Ø {avg[uid]:.0f} Zeichen", f"{members[uid]} (ab 100 Nachrichten)", uid)
+
+        channel, cnt = per_channel.most_common(1)[0]
+        add("msg_channel", "#️⃣", "Beliebtester Text-Channel", f"#{channel}",
+            f"{num(cnt)} Nachrichten ({cnt / len(rows) * 100:.0f} % aller Nachrichten)")
+
+        if night:
+            uid, cnt = night.most_common(1)[0]
+            add("msg_night", "🦉", "Nachteule", members[uid],
+                f"{num(cnt)} Nachrichten zwischen 0 und 5 Uhr", uid)
+        if early:
+            uid, cnt = early.most_common(1)[0]
+            add("msg_early", "🌅", "Frühaufsteher", members[uid],
+                f"{num(cnt)} Nachrichten zwischen 5 und 8 Uhr", uid)
+
+        streaks = {u: _longest_streak(days) for u, days in per_user_days.items()}
+        uid = max(streaks, key=lambda u: streaks[u][0])
+        length, start, end = streaks[uid]
+        add("msg_streak", "📆", "Längste Schreib-Serie", f"{length} Tage am Stück",
+            f"{members[uid]} vom {fmt_day(start)} bis {fmt_day(end)}", uid)
+
+        uid = max(per_user_channels, key=lambda u: len(per_user_channels[u]))
+        add("msg_channels", "🧭", "Überall unterwegs", members[uid],
+            f"hat in {len(per_user_channels[uid])} verschiedenen Text-Channels geschrieben", uid)
+
+        uid, channel, length, ts = rows[0]
+        add("msg_first", "🥚", "Die allererste Nachricht", members[uid],
+            f"in #{channel} am {fmt_day(_to_local(ts))}", uid)
+
+        facts_out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "facts": facts}
+
+    os.makedirs(os.path.dirname(FACTS_OUT_PATH), exist_ok=True)
+    with open(FACTS_OUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(facts_out, f, ensure_ascii=False, indent=2)
+
+    print(f"Fakten geschrieben nach {FACTS_OUT_PATH} ({len(facts_out['facts'])} Nachrichten-Fakten).")
+    return facts_out
+
+
 def push_to_github():
     timestamp = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
     try:
         subprocess.run(
-            ["git", "add", "aktivitaet/data.json", "aktivitaet/voicelog.json", "aktivitaet/daily.json"],
+            ["git", "add", "aktivitaet/data.json", "aktivitaet/voicelog.json", "aktivitaet/daily.json", "aktivitaet/facts.json"],
             cwd=REPO_ROOT, check=True, capture_output=True, text=True,
         )
         commit = subprocess.run(
@@ -178,3 +324,4 @@ if __name__ == "__main__":
     build_export()
     build_voicelog()
     build_daily()
+    build_facts()

@@ -136,6 +136,15 @@ function setTab(tab) {
   });
   const chartWrap = document.getElementById("join-chart-wrap");
   if (chartWrap) chartWrap.hidden = tab !== "joins";
+  const isFacts = tab === "facts";
+  document.getElementById("facts-wrap").hidden = !isFacts;
+  leaderboardEl.hidden = isFacts;
+  searchEl.hidden = isFacts;
+  if (isFacts) {
+    emptyStateEl.hidden = true;
+    if (window.showFacts) window.showFacts();
+    return;
+  }
   render();
   if (tab === "joins" && window.filterJoinChart) window.filterJoinChart(searchTerm);
 }
@@ -146,6 +155,7 @@ document.querySelectorAll(".tab").forEach((btn) => {
 
 searchEl.addEventListener("input", (e) => {
   searchTerm = e.target.value;
+  if (currentTab === "facts") return;
   render();
   if (currentTab === "joins" && window.filterJoinChart) window.filterJoinChart(searchTerm);
 });
@@ -161,7 +171,7 @@ async function load() {
     document.getElementById("stat-members").textContent = (data.member_count || 0).toLocaleString("de-DE");
     document.getElementById("stat-updated").textContent = formatRelativeUpdate(data.generated_at);
 
-    render();
+    if (currentTab !== "facts") render();
     if (window.initJoinChart) window.initJoinChart(data.member_events || []);
   } catch (err) {
     emptyStateEl.hidden = false;

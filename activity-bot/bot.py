@@ -32,7 +32,7 @@ import discord
 from discord.ext import tasks
 from dotenv import load_dotenv
 
-from export_stats import build_daily, build_export, build_voicelog, push_to_github
+from export_stats import build_daily, build_export, build_facts, build_voicelog, push_to_github
 
 load_dotenv()
 
@@ -261,6 +261,7 @@ def _export_and_publish():
         build_export()
         build_voicelog()
         build_daily()
+        build_facts()
         push_to_github()
     except Exception as e:
         print(f"Fehler beim Export/Veröffentlichen: {e}")
