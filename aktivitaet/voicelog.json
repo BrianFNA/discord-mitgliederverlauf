@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:10:15.555682Z",
+  "generated_at": "2026-11-29T18:00:00.173542Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -92635,6 +92635,83 @@
       "joined_at": "2026-11-29T15:01:00.106285",
       "left_at": "2026-11-29T15:02:42.331028",
       "duration_seconds": 102
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T15:17:15.902459",
+      "left_at": "2026-11-29T15:24:46.350108",
+      "duration_seconds": 450
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T15:32:06.910744",
+      "left_at": "2026-11-29T15:33:01.314732",
+      "duration_seconds": 54
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T15:33:01.314732",
+      "left_at": "2026-11-29T16:43:11.733071",
+      "duration_seconds": 4210
+    },
+    {
+      "user_id": "952547173919236126",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T15:36:19.892227",
+      "left_at": "2026-11-29T17:10:38.895397",
+      "duration_seconds": 5659
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:23:26.140869",
+      "left_at": "2026-11-29T16:24:30.146985",
+      "duration_seconds": 64
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:24:30.146985",
+      "left_at": "2026-11-29T16:43:03.439844",
+      "duration_seconds": 1113
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:43:03.439844",
+      "left_at": "2026-11-29T16:49:41.567949",
+      "duration_seconds": 398
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:43:11.733071",
+      "left_at": "2026-11-29T16:47:18.690979",
+      "duration_seconds": 246
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:47:18.690979",
+      "left_at": "2026-11-29T17:05:37.360410",
+      "duration_seconds": 1098
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T16:49:41.567949",
+      "left_at": "2026-11-29T17:10:33.135041",
+      "duration_seconds": 1251
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T17:05:37.360410",
+      "left_at": "2026-11-29T17:10:35.826623",
+      "duration_seconds": 298
     }
   ]
 }
