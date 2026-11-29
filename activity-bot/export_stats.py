@@ -189,6 +189,11 @@ def build_facts():
     ).fetchall()
     con.close()
 
+    # Server-wide numbers (channel totals, shares, writer counts) count every
+    # message, so they match Discord's search and total_messages in data.json.
+    # Only per-person rankings are limited to known members - messages from
+    # deleted accounts ("Deleted User") would otherwise have no name to show.
+    all_rows = rows
     rows = [r for r in rows if r[0] in members]
     facts = []
     top_n = 10
@@ -219,7 +224,7 @@ def build_facts():
                 for i, (uid, payload) in enumerate(items[:top_n])]
 
     if rows:
-        total = len(rows)
+        total = len(all_rows)
         per_user_day = Counter()
         per_user_hour = Counter()
         per_user_month = Counter()
@@ -243,11 +248,13 @@ def build_facts():
             per_user_channels[uid][channel] += 1
             per_user_chars[uid] += length
             per_user_count[uid] += 1
-            per_channel[channel] += 1
-            channel_writers[channel].add(uid)
             if 5 <= lt.hour < 8:
                 early[uid] += 1
             longest.append((length, uid, channel, lt))
+
+        for uid, channel, _, _ in all_rows:
+            per_channel[channel] += 1
+            channel_writers[channel].add(uid)
 
         # Most messages by one person in one day
         items = [(uid, (day, cnt)) for (uid, day), cnt in per_user_day.most_common(top_n)]
