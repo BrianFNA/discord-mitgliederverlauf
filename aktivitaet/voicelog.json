@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:00:00.109598Z",
+  "generated_at": "2026-11-29T15:10:15.555682Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -43,7 +43,7 @@
     },
     "1079715112551727144": {
       "username": "chefinselina",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/753d394f6e58a22b77bce98dfc2c0309.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/5df4e56e2b9a00dbeaa979ed1c521141.png?size=1024"
     },
     "996901520530477196": {
       "username": "lea269",
@@ -91,7 +91,7 @@
     },
     "933145228553097216": {
       "username": "ichlecksiewund.",
-      "avatar_url": "https://cdn.discordapp.com/avatars/933145228553097216/499e43b56e7ec15a447cc49ff5595de4.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/933145228553097216/d10a4dd688bc1baab591f2e35c1180c6.png?size=1024"
     },
     "931861749072793620": {
       "username": "namenlos4539",
@@ -155,7 +155,7 @@
     },
     "836976424874541106": {
       "username": "smurf234",
-      "avatar_url": "https://cdn.discordapp.com/avatars/836976424874541106/870d290a3cd789607852049ce64ee730.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/836976424874541106/a_8dfb90d0e9d5dfd17c1c0357b6f5c7e1.gif?size=1024"
     },
     "831905631924387910": {
       "username": "maaralb",
@@ -247,7 +247,7 @@
     },
     "735974886723551282": {
       "username": "anna_282",
-      "avatar_url": "https://cdn.discordapp.com/avatars/735974886723551282/de03e56e80cfdc42265cb4518044a652.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/735974886723551282/f0432f10b3993044909b1dd3349637f9.png?size=1024"
     },
     "733970429143678986": {
       "username": "bapfelll",
@@ -267,7 +267,7 @@
     },
     "725770348162973797": {
       "username": "leaxoxo",
-      "avatar_url": "https://cdn.discordapp.com/avatars/725770348162973797/403fe53bc565f55ff1c2d29f5a1d3752.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/725770348162973797/2d75d5ef18bc23be20a584ae17a96fb8.png?size=1024"
     },
     "717392986547290244": {
       "username": "tramalama.",
@@ -1647,7 +1647,7 @@
     },
     "1243630132015665176": {
       "username": "4my5unrise",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1243630132015665176/65433ee5883fac0d77a5f76834efae72.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/1243630132015665176/79ef7aafd05ce5eab4b922e745c39e3a.png?size=1024"
     },
     "1395441373603168388": {
       "username": "ein_lion",
@@ -1659,7 +1659,7 @@
     },
     "502847711066849292": {
       "username": "sellibelli",
-      "avatar_url": "https://cdn.discordapp.com/avatars/502847711066849292/e430e66fb9c39ce670be905dd3ae017f.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/502847711066849292/f2aa70a1ab34ba1818dc3fd8a3c3ff75.png?size=1024"
     },
     "1467244308808859915": {
       "username": "kakue007",
@@ -92628,6 +92628,13 @@
       "joined_at": "2026-11-24T19:54:25.561133",
       "left_at": "2026-11-24T20:10:04.117598",
       "duration_seconds": 938
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 2",
+      "joined_at": "2026-11-29T15:01:00.106285",
+      "left_at": "2026-11-29T15:02:42.331028",
+      "duration_seconds": 102
     }
   ]
 }

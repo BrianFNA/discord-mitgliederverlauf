@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T12:00:00.073910Z",
+  "generated_at": "2026-11-29T15:10:15.520318Z",
   "total_messages": 220474,
-  "total_voice_seconds": 40728500,
+  "total_voice_seconds": 40728602,
   "member_count": 417,
   "users": [
     {
@@ -10,7 +10,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1515734202862145660/c2263f5fc4888cc1cf0163a11c1d4c2f.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-07-14T14:44:42.769000"
+      "joined_at": "2026-07-14T14:44:42.769000",
+      "in_server": true
     },
     {
       "user_id": "1489932852564070453",
@@ -18,7 +19,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1489932852564070453/a6debeeca19ff92478338c4c975612f6.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-04-05T09:51:22.631000"
+      "joined_at": "2026-04-05T09:51:22.631000",
+      "in_server": true
     },
     {
       "user_id": "1460233787924287635",
@@ -26,7 +28,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
       "message_count": 0,
       "voice_seconds": 5846,
-      "joined_at": "2026-01-12T11:30:20.036000"
+      "joined_at": "2026-01-12T11:30:20.036000",
+      "in_server": true
     },
     {
       "user_id": "1378017381502156901",
@@ -34,7 +37,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1378017381502156901/54289738120c6ddf5cf36ebe93ec5291.png?size=1024",
       "message_count": 2,
       "voice_seconds": 3829,
-      "joined_at": "2025-06-13T10:43:53.667000"
+      "joined_at": "2025-06-13T10:43:53.667000",
+      "in_server": true
     },
     {
       "user_id": "1260121256989294604",
@@ -42,7 +46,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1260121256989294604/1bbcd14e8e25df5bd6ae2dec17c9c68a.png?size=1024",
       "message_count": 15,
       "voice_seconds": 13274,
-      "joined_at": "2025-11-12T12:12:03.666000"
+      "joined_at": "2025-11-12T12:12:03.666000",
+      "in_server": true
     },
     {
       "user_id": "1217798671098449923",
@@ -50,7 +55,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1217798671098449923/b787e2e898f73445a8e54a5e1a7fee6b.png?size=1024",
       "message_count": 0,
       "voice_seconds": 403,
-      "joined_at": "2026-03-08T11:53:48.440000"
+      "joined_at": "2026-03-08T11:53:48.440000",
+      "in_server": true
     },
     {
       "user_id": "1195509359111835730",
@@ -58,7 +64,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1195509359111835730/71f34c3e75ea83a26b5aa75a485a2733.png?size=1024",
       "message_count": 60,
       "voice_seconds": 57359,
-      "joined_at": "2025-10-30T20:41:44.166000"
+      "joined_at": "2025-10-30T20:41:44.166000",
+      "in_server": true
     },
     {
       "user_id": "1139579997158375486",
@@ -66,7 +73,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1139579997158375486/e8f645ec890edb1b8255a7f8945263a0.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2023-09-25T08:56:22.452000"
+      "joined_at": "2023-09-25T08:56:22.452000",
+      "in_server": true
     },
     {
       "user_id": "1136027223992848384",
@@ -74,7 +82,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1136027223992848384/91629c3f95cc5138a9ec75f6e485eadd.png?size=1024",
       "message_count": 39,
       "voice_seconds": 0,
-      "joined_at": "2023-10-10T20:25:29.601000"
+      "joined_at": "2023-10-10T20:25:29.601000",
+      "in_server": true
     },
     {
       "user_id": "1091381704855392338",
@@ -82,15 +91,17 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1091381704855392338/d6271797243e1c65de1be947630493b8.png?size=1024",
       "message_count": 272,
       "voice_seconds": 291588,
-      "joined_at": "2025-12-08T14:41:00.544000"
+      "joined_at": "2025-12-08T14:41:00.544000",
+      "in_server": true
     },
     {
       "user_id": "1079715112551727144",
       "username": "chefinselina",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/753d394f6e58a22b77bce98dfc2c0309.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/5df4e56e2b9a00dbeaa979ed1c521141.png?size=1024",
       "message_count": 131,
       "voice_seconds": 107803,
-      "joined_at": "2023-05-29T12:26:24.014000"
+      "joined_at": "2023-05-29T12:26:24.014000",
+      "in_server": true
     },
     {
       "user_id": "996901520530477196",
@@ -98,7 +109,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/996901520530477196/87ff94c9c6e2e2eccd589f9253c8dda3.png?size=1024",
       "message_count": 17,
       "voice_seconds": 138870,
-      "joined_at": "2022-08-01T23:14:53.979000"
+      "joined_at": "2022-08-01T23:14:53.979000",
+      "in_server": true
     },
     {
       "user_id": "984934979932946443",
@@ -106,7 +118,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/984934979932946443/41fea2f902e5af014ea46db781200af6.png?size=1024",
       "message_count": 573,
       "voice_seconds": 695635,
-      "joined_at": "2026-04-10T20:38:24.754000"
+      "joined_at": "2026-04-10T20:38:24.754000",
+      "in_server": true
     },
     {
       "user_id": "983011240223842414",
@@ -114,7 +127,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/983011240223842414/3f5e37921802a5ae3d0dfdb12ddefea0.png?size=1024",
       "message_count": 19,
       "voice_seconds": 68021,
-      "joined_at": "2022-07-14T15:37:53.988000"
+      "joined_at": "2022-07-14T15:37:53.988000",
+      "in_server": true
     },
     {
       "user_id": "972029102200606720",
@@ -122,7 +136,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/972029102200606720/2a34b554740f320fd3fec39e5e5431fd.png?size=1024",
       "message_count": 0,
       "voice_seconds": 8127,
-      "joined_at": "2022-06-21T15:49:12.143000"
+      "joined_at": "2022-06-21T15:49:12.143000",
+      "in_server": true
     },
     {
       "user_id": "965230328845303870",
@@ -130,7 +145,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/965230328845303870/a44e5b24b7772923b709bce3ebe99aa1.png?size=1024",
       "message_count": 38,
       "voice_seconds": 59417,
-      "joined_at": "2022-08-24T11:51:49.882000"
+      "joined_at": "2022-08-24T11:51:49.882000",
+      "in_server": true
     },
     {
       "user_id": "956990522554200155",
@@ -138,7 +154,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/956990522554200155/2f83830212786f4a4ccf064490209b6d.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-05T05:40:06.282000"
+      "joined_at": "2022-10-05T05:40:06.282000",
+      "in_server": true
     },
     {
       "user_id": "952547173919236126",
@@ -146,7 +163,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/952547173919236126/8dd04f89aca03736f7db16da75455ee5.png?size=1024",
       "message_count": 2434,
       "voice_seconds": 2560468,
-      "joined_at": "2022-03-13T13:43:18.784000"
+      "joined_at": "2022-03-13T13:43:18.784000",
+      "in_server": true
     },
     {
       "user_id": "951186130571771995",
@@ -154,7 +172,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/951186130571771995/dec66ebb3839b49627d54a4129704aa0.png?size=1024",
       "message_count": 1257,
       "voice_seconds": 62675,
-      "joined_at": "2022-03-09T18:38:23.666000"
+      "joined_at": "2022-03-09T18:38:23.666000",
+      "in_server": true
     },
     {
       "user_id": "948504496156315698",
@@ -162,7 +181,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/948504496156315698/3fb7e77d3b2a796930a2e83b20d03a77.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-22T13:51:10.433000"
+      "joined_at": "2022-10-22T13:51:10.433000",
+      "in_server": true
     },
     {
       "user_id": "939297316999929977",
@@ -170,7 +190,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/939297316999929977/381f604d041d4344cc7c3a47fe54663f.png?size=1024",
       "message_count": 43,
       "voice_seconds": 0,
-      "joined_at": "2022-02-04T23:18:43.240000"
+      "joined_at": "2022-02-04T23:18:43.240000",
+      "in_server": true
     },
     {
       "user_id": "937777908347437067",
@@ -178,15 +199,17 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/937777908347437067/34781e635fc458846b92d17bdcd19300.png?size=1024",
       "message_count": 60,
       "voice_seconds": 1459,
-      "joined_at": "2022-01-31T18:38:07.530000"
+      "joined_at": "2022-01-31T18:38:07.530000",
+      "in_server": true
     },
     {
       "user_id": "933145228553097216",
       "username": "ichlecksiewund.",
-      "avatar_url": "https://cdn.discordapp.com/avatars/933145228553097216/499e43b56e7ec15a447cc49ff5595de4.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/933145228553097216/d10a4dd688bc1baab591f2e35c1180c6.png?size=1024",
       "message_count": 12151,
       "voice_seconds": 139158,
-      "joined_at": "2024-10-16T15:00:34.014000"
+      "joined_at": "2024-10-16T15:00:34.014000",
+      "in_server": true
     },
     {
       "user_id": "931861749072793620",
@@ -194,7 +217,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T19:47:45.796000"
+      "joined_at": "2022-07-15T19:47:45.796000",
+      "in_server": true
     },
     {
       "user_id": "931284980804509717",
@@ -202,7 +226,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/931284980804509717/137a7a25a7bb693f29b2b4b4ecb28e20.png?size=1024",
       "message_count": 0,
       "voice_seconds": 9790,
-      "joined_at": "2022-02-13T20:12:44.023000"
+      "joined_at": "2022-02-13T20:12:44.023000",
+      "in_server": true
     },
     {
       "user_id": "926930570397745273",
@@ -210,7 +235,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/926930570397745273/abd058061589565178e52d44ea3c0639.png?size=1024",
       "message_count": 0,
       "voice_seconds": 10669,
-      "joined_at": "2025-11-04T17:47:28.255000"
+      "joined_at": "2025-11-04T17:47:28.255000",
+      "in_server": true
     },
     {
       "user_id": "925369804586623066",
@@ -218,7 +244,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/925369804586623066/3eb475a55411ec0282d6251d7ab7a921.png?size=1024",
       "message_count": 2847,
       "voice_seconds": 1204856,
-      "joined_at": "2022-07-07T15:11:36.113000"
+      "joined_at": "2022-07-07T15:11:36.113000",
+      "in_server": true
     },
     {
       "user_id": "924469832248868866",
@@ -226,7 +253,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/924469832248868866/ebad8d3899b9031d80184bb429d7b277.png?size=1024",
       "message_count": 1,
       "voice_seconds": 10,
-      "joined_at": "2023-02-01T15:36:17.949000"
+      "joined_at": "2023-02-01T15:36:17.949000",
+      "in_server": true
     },
     {
       "user_id": "916001023875768380",
@@ -234,7 +262,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/916001023875768380/677d8a7eec933d5839f7a0818fbcd352.png?size=1024",
       "message_count": 49,
       "voice_seconds": 0,
-      "joined_at": "2022-03-07T22:07:49.857000"
+      "joined_at": "2022-03-07T22:07:49.857000",
+      "in_server": true
     },
     {
       "user_id": "915710454708453377",
@@ -242,7 +271,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/915710454708453377/8df9c30de433fe721cd26541fe172464.png?size=1024",
       "message_count": 2863,
       "voice_seconds": 215432,
-      "joined_at": "2022-12-03T16:15:37.568000"
+      "joined_at": "2022-12-03T16:15:37.568000",
+      "in_server": true
     },
     {
       "user_id": "897931717808115732",
@@ -250,7 +280,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/897931717808115732/7be18b28ea1fdb444bff0ecf88fddf27.png?size=1024",
       "message_count": 0,
       "voice_seconds": 15,
-      "joined_at": "2026-02-01T19:35:25.821000"
+      "joined_at": "2026-02-01T19:35:25.821000",
+      "in_server": true
     },
     {
       "user_id": "894963544313987082",
@@ -258,7 +289,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/894963544313987082/562463f2d4ac6d7f4ebcba60e90eb632.png?size=1024",
       "message_count": 11,
       "voice_seconds": 0,
-      "joined_at": "2023-10-25T14:15:58.823000"
+      "joined_at": "2023-10-25T14:15:58.823000",
+      "in_server": true
     },
     {
       "user_id": "892638423020605500",
@@ -266,7 +298,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/892638423020605500/ed9d0a90e906fcccfb1fd74860c338fa.png?size=1024",
       "message_count": 107,
       "voice_seconds": 18425,
-      "joined_at": "2021-10-01T19:08:07.371000"
+      "joined_at": "2021-10-01T19:08:07.371000",
+      "in_server": true
     },
     {
       "user_id": "873113801447317584",
@@ -274,7 +307,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/873113801447317584/d6e0b22bec70ffe5407f686470f7886b.png?size=1024",
       "message_count": 502,
       "voice_seconds": 1867,
-      "joined_at": "2022-09-29T18:55:38.977000"
+      "joined_at": "2022-09-29T18:55:38.977000",
+      "in_server": true
     },
     {
       "user_id": "867444072733474836",
@@ -282,7 +316,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/867444072733474836/79a3b1affa2362b5dc9f6274abdd3762.png?size=1024",
       "message_count": 22,
       "voice_seconds": 2883,
-      "joined_at": "2025-01-01T15:46:15.197000"
+      "joined_at": "2025-01-01T15:46:15.197000",
+      "in_server": true
     },
     {
       "user_id": "867154674422120479",
@@ -290,7 +325,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/867154674422120479/7f471a0fc14f1e97f74f845e52294712.png?size=1024",
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2021-09-19T16:06:07.833000"
+      "joined_at": "2021-09-19T16:06:07.833000",
+      "in_server": true
     },
     {
       "user_id": "858994164669612033",
@@ -298,7 +334,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/858994164669612033/86c8d87398209a60ce03652a7bf593de.png?size=1024",
       "message_count": 0,
       "voice_seconds": 4,
-      "joined_at": "2022-07-15T21:42:32.978000"
+      "joined_at": "2022-07-15T21:42:32.978000",
+      "in_server": true
     },
     {
       "user_id": "839557097859711006",
@@ -306,15 +343,17 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/2.png",
       "message_count": 183,
       "voice_seconds": 115600,
-      "joined_at": "2021-10-26T11:14:17.443000"
+      "joined_at": "2021-10-26T11:14:17.443000",
+      "in_server": true
     },
     {
       "user_id": "836976424874541106",
       "username": "smurf234",
-      "avatar_url": "https://cdn.discordapp.com/avatars/836976424874541106/870d290a3cd789607852049ce64ee730.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/836976424874541106/a_8dfb90d0e9d5dfd17c1c0357b6f5c7e1.gif?size=1024",
       "message_count": 1297,
       "voice_seconds": 173894,
-      "joined_at": "2022-02-03T19:17:08.206000"
+      "joined_at": "2022-02-03T19:17:08.206000",
+      "in_server": true
     },
     {
       "user_id": "831905631924387910",
@@ -322,7 +361,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/831905631924387910/1a439662a98e60960d4e3034c6deae47.png?size=1024",
       "message_count": 0,
       "voice_seconds": 2448,
-      "joined_at": "2023-01-31T18:57:46.297000"
+      "joined_at": "2023-01-31T18:57:46.297000",
+      "in_server": true
     },
     {
       "user_id": "825462622123982918",
@@ -330,7 +370,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/825462622123982918/eda6d9a8e24d4a7347e10ca213e3e0b4.png?size=1024",
       "message_count": 13,
       "voice_seconds": 0,
-      "joined_at": "2022-11-28T21:39:42.378000"
+      "joined_at": "2022-11-28T21:39:42.378000",
+      "in_server": true
     },
     {
       "user_id": "817410033478008883",
@@ -338,7 +379,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
       "message_count": 0,
       "voice_seconds": 15876,
-      "joined_at": "2022-11-01T18:13:29.401000"
+      "joined_at": "2022-11-01T18:13:29.401000",
+      "in_server": true
     },
     {
       "user_id": "815882405541052438",
@@ -346,7 +388,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
       "message_count": 0,
       "voice_seconds": 4564,
-      "joined_at": "2023-02-10T13:40:12.881000"
+      "joined_at": "2023-02-10T13:40:12.881000",
+      "in_server": true
     },
     {
       "user_id": "804344831811256351",
@@ -354,7 +397,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/804344831811256351/9b25f558dbc423266a5dbccfa18dfd21.png?size=1024",
       "message_count": 0,
       "voice_seconds": 4321,
-      "joined_at": "2025-10-13T19:33:22.265000"
+      "joined_at": "2025-10-13T19:33:22.265000",
+      "in_server": true
     },
     {
       "user_id": "802561114293403679",
@@ -362,7 +406,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/802561114293403679/a41775f337c1c4b5bbafcd460d3afb44.png?size=1024",
       "message_count": 5,
       "voice_seconds": 6089,
-      "joined_at": "2023-02-02T17:27:15.623000"
+      "joined_at": "2023-02-02T17:27:15.623000",
+      "in_server": true
     },
     {
       "user_id": "798573791273549884",
@@ -370,7 +415,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-12-12T05:37:09.167000"
+      "joined_at": "2023-12-12T05:37:09.167000",
+      "in_server": true
     },
     {
       "user_id": "789585087477710858",
@@ -378,7 +424,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/789585087477710858/71f4825b037719d8bf6acd2330faaa1c.png?size=1024",
       "message_count": 54205,
       "voice_seconds": 2374913,
-      "joined_at": "2021-10-10T10:15:10.993000"
+      "joined_at": "2021-10-10T10:15:10.993000",
+      "in_server": true
     },
     {
       "user_id": "788824150633611364",
@@ -386,7 +433,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/788824150633611364/652452152a99d33bef19b96efed81269.png?size=1024",
       "message_count": 6,
       "voice_seconds": 120207,
-      "joined_at": "2021-10-08T19:13:30.871000"
+      "joined_at": "2021-10-08T19:13:30.871000",
+      "in_server": true
     },
     {
       "user_id": "787713829760794686",
@@ -394,7 +442,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/787713829760794686/e3859977e0910958a7bc9fff40725a79.png?size=1024",
       "message_count": 4082,
       "voice_seconds": 248638,
-      "joined_at": "2022-05-26T18:44:25.587000"
+      "joined_at": "2022-05-26T18:44:25.587000",
+      "in_server": true
     },
     {
       "user_id": "782982223783395388",
@@ -402,7 +451,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/782982223783395388/edd348f2cce8545091c3551664c37861.png?size=1024",
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2022-03-05T21:31:36.090000"
+      "joined_at": "2022-03-05T21:31:36.090000",
+      "in_server": true
     },
     {
       "user_id": "782285504082345994",
@@ -410,7 +460,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/782285504082345994/20e40175a4563e52c954332b4e9a2162.png?size=1024",
       "message_count": 8062,
       "voice_seconds": 497752,
-      "joined_at": "2022-05-31T14:47:11.470000"
+      "joined_at": "2022-05-31T14:47:11.470000",
+      "in_server": true
     },
     {
       "user_id": "779763215105130507",
@@ -418,7 +469,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/779763215105130507/344fe7bc0317f0eac38cd6805952da0e.png?size=1024",
       "message_count": 4,
       "voice_seconds": 12857,
-      "joined_at": "2023-06-17T21:41:59.008000"
+      "joined_at": "2023-06-17T21:41:59.008000",
+      "in_server": true
     },
     {
       "user_id": "777163303582695425",
@@ -426,7 +478,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/777163303582695425/c804f2199d1130e32183d54076722e62.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-09T18:17:50.038000"
+      "joined_at": "2022-07-09T18:17:50.038000",
+      "in_server": true
     },
     {
       "user_id": "773160999783104532",
@@ -434,7 +487,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/773160999783104532/00c75ea928b79c17684c4b9e5a2ed3bc.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-04T20:19:39.859000"
+      "joined_at": "2022-02-04T20:19:39.859000",
+      "in_server": true
     },
     {
       "user_id": "772452385834532874",
@@ -442,7 +496,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/772452385834532874/7240382a07c948e2706ce9492bbfac9b.png?size=1024",
       "message_count": 8,
       "voice_seconds": 55542,
-      "joined_at": "2024-12-13T20:42:34.483000"
+      "joined_at": "2024-12-13T20:42:34.483000",
+      "in_server": true
     },
     {
       "user_id": "770947994228883487",
@@ -450,7 +505,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/770947994228883487/43b481368130933e35168dd0bdb1e140.png?size=1024",
       "message_count": 1510,
       "voice_seconds": 209044,
-      "joined_at": "2022-04-18T12:55:30.435000"
+      "joined_at": "2022-04-18T12:55:30.435000",
+      "in_server": true
     },
     {
       "user_id": "764473351556300800",
@@ -458,15 +514,17 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/764473351556300800/73ba55a8d5239eafcd50c55f361ed450.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-06-01T19:29:17.961000"
+      "joined_at": "2022-06-01T19:29:17.961000",
+      "in_server": true
     },
     {
       "user_id": "760836402807570504",
       "username": "2xiq_",
       "avatar_url": "https://cdn.discordapp.com/avatars/760836402807570504/f959561733d520c6ab14260ccda8e6b6.png?size=1024",
       "message_count": 165,
-      "voice_seconds": 125395,
-      "joined_at": "2025-01-31T13:41:34.119000"
+      "voice_seconds": 125497,
+      "joined_at": "2025-01-31T13:41:34.119000",
+      "in_server": true
     },
     {
       "user_id": "750001778178654319",
@@ -474,7 +532,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/750001778178654319/8074cbb26767743d4129628d2d6db6e1.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2021-09-24T19:41:13.060000"
+      "joined_at": "2021-09-24T19:41:13.060000",
+      "in_server": true
     },
     {
       "user_id": "744930965155217519",
@@ -482,7 +541,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
       "message_count": 14,
       "voice_seconds": 0,
-      "joined_at": "2022-04-14T14:22:29.585000"
+      "joined_at": "2022-04-14T14:22:29.585000",
+      "in_server": true
     },
     {
       "user_id": "736564810589798500",
@@ -490,15 +550,17 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
       "message_count": 0,
       "voice_seconds": 2809,
-      "joined_at": "2021-09-16T15:49:44.180000"
+      "joined_at": "2021-09-16T15:49:44.180000",
+      "in_server": true
     },
     {
       "user_id": "735974886723551282",
       "username": "anna_282",
-      "avatar_url": "https://cdn.discordapp.com/avatars/735974886723551282/de03e56e80cfdc42265cb4518044a652.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/735974886723551282/f0432f10b3993044909b1dd3349637f9.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-19T22:46:50.182000"
+      "joined_at": "2022-02-19T22:46:50.182000",
+      "in_server": true
     },
     {
       "user_id": "733970429143678986",
@@ -506,7 +568,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/733970429143678986/129fd62009e26f33445297067998cf02.png?size=1024",
       "message_count": 999,
       "voice_seconds": 526486,
-      "joined_at": "2022-12-15T19:09:44.701000"
+      "joined_at": "2022-12-15T19:09:44.701000",
+      "in_server": true
     },
     {
       "user_id": "732175178900963369",
@@ -514,7 +577,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/732175178900963369/f4318e1a49d550e4c7dcc8ec65b70f29.png?size=1024",
       "message_count": 6,
       "voice_seconds": 8286,
-      "joined_at": "2026-02-15T17:53:50.924000"
+      "joined_at": "2026-02-15T17:53:50.924000",
+      "in_server": true
     },
     {
       "user_id": "731838283914674196",
@@ -522,7 +586,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/731838283914674196/ec86b4f31bb7f7e98523092e8fb0e180.png?size=1024",
       "message_count": 205,
       "voice_seconds": 32595,
-      "joined_at": "2022-02-26T10:03:49.143000"
+      "joined_at": "2022-02-26T10:03:49.143000",
+      "in_server": true
     },
     {
       "user_id": "727216768031916043",
@@ -530,15 +595,17 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/727216768031916043/a83c1e19540887e6637a79fad96ee613.png?size=1024",
       "message_count": 165,
       "voice_seconds": 20,
-      "joined_at": "2022-07-16T07:51:10.151000"
+      "joined_at": "2022-07-16T07:51:10.151000",
+      "in_server": true
     },
     {
       "user_id": "725770348162973797",
       "username": "leaxoxo",
-      "avatar_url": "https://cdn.discordapp.com/avatars/725770348162973797/403fe53bc565f55ff1c2d29f5a1d3752.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/725770348162973797/2d75d5ef18bc23be20a584ae17a96fb8.png?size=1024",
       "message_count": 7,
       "voice_seconds": 1369,
-      "joined_at": "2022-07-11T08:29:38.175000"
+      "joined_at": "2022-07-11T08:29:38.175000",
+      "in_server": true
     },
     {
       "user_id": "717392986547290244",
@@ -546,7 +613,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/717392986547290244/ae59fbf5cea6b13b0c75942e7c0f9582.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2021-10-09T19:37:08.874000"
+      "joined_at": "2021-10-09T19:37:08.874000",
+      "in_server": true
     },
     {
       "user_id": "710581165660307478",
@@ -554,7 +622,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/710581165660307478/c09806b71bcb694cf15497c9f6d5804e.png?size=1024",
       "message_count": 7897,
       "voice_seconds": 4959706,
-      "joined_at": "2021-10-07T15:45:08.894000"
+      "joined_at": "2021-10-07T15:45:08.894000",
+      "in_server": true
     },
     {
       "user_id": "710515545937805443",
@@ -562,7 +631,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/710515545937805443/37486edca662eeea88eb1d6096bd555c.png?size=1024",
       "message_count": 5,
       "voice_seconds": 15,
-      "joined_at": "2022-08-21T16:14:07.942000"
+      "joined_at": "2022-08-21T16:14:07.942000",
+      "in_server": true
     },
     {
       "user_id": "710455477103755306",
@@ -570,7 +640,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/710455477103755306/3044899929efe60914265a9aa9e0a05e.png?size=1024",
       "message_count": 0,
       "voice_seconds": 4880,
-      "joined_at": "2023-06-21T17:48:33.420000"
+      "joined_at": "2023-06-21T17:48:33.420000",
+      "in_server": true
     },
     {
       "user_id": "701866145870774393",
@@ -578,7 +649,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/701866145870774393/703d8230f2e7cd2dcfb02072a3b8f0f0.png?size=1024",
       "message_count": 121,
       "voice_seconds": 4336,
-      "joined_at": "2021-09-19T16:58:24.793000"
+      "joined_at": "2021-09-19T16:58:24.793000",
+      "in_server": true
     },
     {
       "user_id": "696708735393071204",
@@ -586,7 +658,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/696708735393071204/f4a5af1d601c472af46bb9f610a7e560.png?size=1024",
       "message_count": 3804,
       "voice_seconds": 337799,
-      "joined_at": "2021-10-10T10:39:55.978000"
+      "joined_at": "2021-10-10T10:39:55.978000",
+      "in_server": true
     },
     {
       "user_id": "694171652732485663",
@@ -594,7 +667,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/694171652732485663/5d762ac61f0db6d153ddda2a5f5eaccd.png?size=1024",
       "message_count": 9865,
       "voice_seconds": 1163828,
-      "joined_at": "2021-10-03T10:44:03.492000"
+      "joined_at": "2021-10-03T10:44:03.492000",
+      "in_server": true
     },
     {
       "user_id": "690578726576062534",
@@ -602,7 +676,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/690578726576062534/b7cb3a6836f53e322d514ed65a929de8.png?size=1024",
       "message_count": 0,
       "voice_seconds": 10,
-      "joined_at": "2022-01-20T19:07:53.710000"
+      "joined_at": "2022-01-20T19:07:53.710000",
+      "in_server": true
     },
     {
       "user_id": "690217680447602690",
@@ -610,7 +685,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/690217680447602690/290c07e8dbf7e73620b1e38092959aa3.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-02-14T15:49:24.835000"
+      "joined_at": "2025-02-14T15:49:24.835000",
+      "in_server": true
     },
     {
       "user_id": "689783809604059150",
@@ -618,7 +694,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/689783809604059150/a406d75e54429f562451e4a9511a9c24.png?size=1024",
       "message_count": 101,
       "voice_seconds": 0,
-      "joined_at": "2023-01-12T11:46:15.832000"
+      "joined_at": "2023-01-12T11:46:15.832000",
+      "in_server": true
     },
     {
       "user_id": "686664914886197307",
@@ -626,7 +703,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/686664914886197307/3b58225778274cf722fbb64a5b34f4f7.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T19:04:56.777000"
+      "joined_at": "2022-07-15T19:04:56.777000",
+      "in_server": true
     },
     {
       "user_id": "683054149113479177",
@@ -634,7 +712,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/683054149113479177/804e3a719106a30bc3978e0ccb3acf33.png?size=1024",
       "message_count": 141,
       "voice_seconds": 3337,
-      "joined_at": "2021-10-09T16:18:25.046000"
+      "joined_at": "2021-10-09T16:18:25.046000",
+      "in_server": true
     },
     {
       "user_id": "673614659236003861",
@@ -642,7 +721,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/673614659236003861/da834803ea37d33873ef8d73928983bc.png?size=1024",
       "message_count": 3,
       "voice_seconds": 13534,
-      "joined_at": "2026-01-01T19:11:38.306000"
+      "joined_at": "2026-01-01T19:11:38.306000",
+      "in_server": true
     },
     {
       "user_id": "670731937228390400",
@@ -650,7 +730,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/670731937228390400/3054ff1bfe04820d476f50ba12f9659b.png?size=1024",
       "message_count": 7300,
       "voice_seconds": 4763424,
-      "joined_at": "2021-10-13T18:20:31.163000"
+      "joined_at": "2021-10-13T18:20:31.163000",
+      "in_server": true
     },
     {
       "user_id": "668473877961244682",
@@ -658,7 +739,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/668473877961244682/486f8da547b4f750632b424a58953897.png?size=1024",
       "message_count": 7,
       "voice_seconds": 0,
-      "joined_at": "2021-11-15T21:35:06.129000"
+      "joined_at": "2021-11-15T21:35:06.129000",
+      "in_server": true
     },
     {
       "user_id": "665641027486613504",
@@ -666,7 +748,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/665641027486613504/59d6235e26d3318a9a14373693df68fe.png?size=1024",
       "message_count": 4283,
       "voice_seconds": 354602,
-      "joined_at": "2021-09-25T10:09:06.285000"
+      "joined_at": "2021-09-25T10:09:06.285000",
+      "in_server": true
     },
     {
       "user_id": "661942807346413578",
@@ -674,7 +757,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/661942807346413578/cb92da2b2d3c70ae648ff5f12fc7e7e1.png?size=1024",
       "message_count": 269,
       "voice_seconds": 735511,
-      "joined_at": "2021-09-19T16:45:31.259000"
+      "joined_at": "2021-09-19T16:45:31.259000",
+      "in_server": true
     },
     {
       "user_id": "652553915430076457",
@@ -682,7 +766,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/652553915430076457/c3dc096cbf2465c001b09fe39b52d670.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-04T20:19:49.867000"
+      "joined_at": "2022-02-04T20:19:49.867000",
+      "in_server": true
     },
     {
       "user_id": "635062290064080897",
@@ -690,7 +775,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/635062290064080897/a_e0c23052a74763315cc00a9e98ab3022.gif?size=1024",
       "message_count": 1,
       "voice_seconds": 35989,
-      "joined_at": "2025-04-21T14:32:45.593000"
+      "joined_at": "2025-04-21T14:32:45.593000",
+      "in_server": true
     },
     {
       "user_id": "633716767885099009",
@@ -698,7 +784,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/633716767885099009/c55d838c41527c7c9c5bb142e35b8bde.png?size=1024",
       "message_count": 453,
       "voice_seconds": 80904,
-      "joined_at": "2021-10-10T19:35:35.412000"
+      "joined_at": "2021-10-10T19:35:35.412000",
+      "in_server": true
     },
     {
       "user_id": "621706727540391939",
@@ -706,7 +793,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/621706727540391939/57ef0d59fa557191868da859c9e11fe5.png?size=1024",
       "message_count": 1849,
       "voice_seconds": 56298,
-      "joined_at": "2021-10-10T10:43:30.975000"
+      "joined_at": "2021-10-10T10:43:30.975000",
+      "in_server": true
     },
     {
       "user_id": "621359096121131029",
@@ -714,7 +802,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/621359096121131029/c7ac159304d15287b946ce6326d42d2c.png?size=1024",
       "message_count": 15,
       "voice_seconds": 12381,
-      "joined_at": "2022-02-07T19:30:15.981000"
+      "joined_at": "2022-02-07T19:30:15.981000",
+      "in_server": true
     },
     {
       "user_id": "614761140794425355",
@@ -722,7 +811,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/614761140794425355/b0fbc4de394f2c4a4c00d546f670f4ec.png?size=1024",
       "message_count": 1,
       "voice_seconds": 2504,
-      "joined_at": "2021-11-05T12:12:33.731000"
+      "joined_at": "2021-11-05T12:12:33.731000",
+      "in_server": true
     },
     {
       "user_id": "604767162300629013",
@@ -730,7 +820,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/604767162300629013/6c0be5c80bbc51b1b5218e3f235e8f7e.png?size=1024",
       "message_count": 3069,
       "voice_seconds": 366000,
-      "joined_at": "2021-09-26T16:52:13.824000"
+      "joined_at": "2021-09-26T16:52:13.824000",
+      "in_server": true
     },
     {
       "user_id": "604177348455039007",
@@ -738,7 +829,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/604177348455039007/9472fe369e523e5bae2cd77a98c54f4a.png?size=1024",
       "message_count": 1519,
       "voice_seconds": 256354,
-      "joined_at": "2023-10-26T18:07:41.459000"
+      "joined_at": "2023-10-26T18:07:41.459000",
+      "in_server": true
     },
     {
       "user_id": "586620546041511963",
@@ -746,7 +838,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/586620546041511963/49e256c7771f8de750aef5118ac428b3.png?size=1024",
       "message_count": 114,
       "voice_seconds": 15181,
-      "joined_at": "2023-01-31T18:53:06.117000"
+      "joined_at": "2023-01-31T18:53:06.117000",
+      "in_server": true
     },
     {
       "user_id": "576861278761648150",
@@ -754,7 +847,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/576861278761648150/3d700b00f2e7bbe52990a269e71c8218.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-14T16:20:11.051000"
+      "joined_at": "2022-04-14T16:20:11.051000",
+      "in_server": true
     },
     {
       "user_id": "556899946293362719",
@@ -762,7 +856,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/556899946293362719/880c03fd1d2bc91161f95ee86888a865.png?size=1024",
       "message_count": 625,
       "voice_seconds": 13073,
-      "joined_at": "2023-03-28T10:17:03.131000"
+      "joined_at": "2023-03-28T10:17:03.131000",
+      "in_server": true
     },
     {
       "user_id": "550010137281298453",
@@ -770,7 +865,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/550010137281298453/722655ac246cf03b2d213ce939cbccbe.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2022-04-28T15:30:32.903000"
+      "joined_at": "2022-04-28T15:30:32.903000",
+      "in_server": true
     },
     {
       "user_id": "546082197832990752",
@@ -778,7 +874,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/546082197832990752/48160328c3bf10c77a9fa8777ace2d35.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-11-17T21:14:31.592000"
+      "joined_at": "2022-11-17T21:14:31.592000",
+      "in_server": true
     },
     {
       "user_id": "545621249100087321",
@@ -786,7 +883,8 @@
       "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-10-31T20:05:23.757000"
+      "joined_at": "2025-10-31T20:05:23.757000",
+      "in_server": true
     },
     {
       "user_id": "544194566358564864",
@@ -794,7 +892,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/544194566358564864/57a0454aa78f09e40f4325a0988fab86.png?size=1024",
       "message_count": 101,
       "voice_seconds": 0,
-      "joined_at": "2023-10-05T17:50:28.160000"
+      "joined_at": "2023-10-05T17:50:28.160000",
+      "in_server": true
     },
     {
       "user_id": "542409361146904606",
@@ -802,7 +901,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/542409361146904606/6b751045ea4434d3e39399ea492b17c9.png?size=1024",
       "message_count": 67,
       "voice_seconds": 75412,
-      "joined_at": "2022-01-24T13:00:40.041000"
+      "joined_at": "2022-01-24T13:00:40.041000",
+      "in_server": true
     },
     {
       "user_id": "538846506195615764",
@@ -810,7 +910,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/538846506195615764/d136e4a511a012a2bc0919459ac0bcd9.png?size=1024",
       "message_count": 833,
       "voice_seconds": 27563,
-      "joined_at": "2022-04-13T11:29:41.386000"
+      "joined_at": "2022-04-13T11:29:41.386000",
+      "in_server": true
     },
     {
       "user_id": "538432766740791298",
@@ -818,7 +919,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/538432766740791298/d0da860a8639b91bfdfd81a49c7f10ec.png?size=1024",
       "message_count": 28,
       "voice_seconds": 10851,
-      "joined_at": "2021-11-06T20:25:12.578000"
+      "joined_at": "2021-11-06T20:25:12.578000",
+      "in_server": true
     },
     {
       "user_id": "536289258630283287",
@@ -826,7 +928,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/536289258630283287/c5e9b4de14fc7d16a15654c875cc7c0d.png?size=1024",
       "message_count": 0,
       "voice_seconds": 49253,
-      "joined_at": "2022-02-16T20:16:43.884000"
+      "joined_at": "2022-02-16T20:16:43.884000",
+      "in_server": true
     },
     {
       "user_id": "535143324705619968",
@@ -834,7 +937,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/535143324705619968/8cd6204e271bf5a0aad7c66115457caa.png?size=1024",
       "message_count": 0,
       "voice_seconds": 2683,
-      "joined_at": "2023-05-11T19:44:21.030000"
+      "joined_at": "2023-05-11T19:44:21.030000",
+      "in_server": true
     },
     {
       "user_id": "531856321214152719",
@@ -842,7 +946,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/531856321214152719/60b9f2f7aa659388117ae2e4f88a80d6.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-12-23T21:36:39.043000"
+      "joined_at": "2022-12-23T21:36:39.043000",
+      "in_server": true
     },
     {
       "user_id": "525783581885464587",
@@ -850,7 +955,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/525783581885464587/123ea14bf6b04c2f79b49e3acbd80dbf.png?size=1024",
       "message_count": 37,
       "voice_seconds": 13409,
-      "joined_at": "2021-10-13T19:06:06.200000"
+      "joined_at": "2021-10-13T19:06:06.200000",
+      "in_server": true
     },
     {
       "user_id": "515812434003623951",
@@ -858,7 +964,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/515812434003623951/ce771d0303951496f48e2c8460cc721e.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-11-06T16:15:38.747000"
+      "joined_at": "2023-11-06T16:15:38.747000",
+      "in_server": true
     },
     {
       "user_id": "507227222902571008",
@@ -866,7 +973,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/507227222902571008/5cafcd98e7b4c43778e765c17ade9ed8.png?size=1024",
       "message_count": 24239,
       "voice_seconds": 6190261,
-      "joined_at": "2021-09-12T09:39:37.773000"
+      "joined_at": "2021-09-12T09:39:37.773000",
+      "in_server": true
     },
     {
       "user_id": "502828910635909122",
@@ -874,7 +982,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/502828910635909122/438dc8e4b8237c720ac27ea9af227f20.png?size=1024",
       "message_count": 134,
       "voice_seconds": 120241,
-      "joined_at": "2021-11-25T17:17:42.528000"
+      "joined_at": "2021-11-25T17:17:42.528000",
+      "in_server": true
     },
     {
       "user_id": "492971593761423360",
@@ -882,7 +991,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/492971593761423360/39db13daf8f4d40068c268c99fd7f645.png?size=1024",
       "message_count": 0,
       "voice_seconds": 4192,
-      "joined_at": "2021-10-10T14:40:23.888000"
+      "joined_at": "2021-10-10T14:40:23.888000",
+      "in_server": true
     },
     {
       "user_id": "490946140800548864",
@@ -890,7 +1000,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/490946140800548864/3238b6c39e6c64d5637d4a8c788e885a.png?size=1024",
       "message_count": 3,
       "voice_seconds": 0,
-      "joined_at": "2021-10-09T14:54:14.268000"
+      "joined_at": "2021-10-09T14:54:14.268000",
+      "in_server": true
     },
     {
       "user_id": "486059041718665226",
@@ -898,7 +1009,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/486059041718665226/fd79b2fc3d78c6a0da6f26bf2b43f0de.png?size=1024",
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2023-10-31T14:57:39.377000"
+      "joined_at": "2023-10-31T14:57:39.377000",
+      "in_server": true
     },
     {
       "user_id": "476015717712396288",
@@ -906,7 +1018,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/476015717712396288/4c4fad6b2b5bf47812b0e41f07ca0bec.png?size=1024",
       "message_count": 128,
       "voice_seconds": 205461,
-      "joined_at": "2021-09-16T15:49:37.090000"
+      "joined_at": "2021-09-16T15:49:37.090000",
+      "in_server": true
     },
     {
       "user_id": "473924659687981057",
@@ -914,7 +1027,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/473924659687981057/8647c195891638d4abfab57f88be94d0.png?size=1024",
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2023-08-12T22:20:49.022000"
+      "joined_at": "2023-08-12T22:20:49.022000",
+      "in_server": true
     },
     {
       "user_id": "455333308264349698",
@@ -922,7 +1036,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/455333308264349698/114d5860d92dc481abce65da439308bb.png?size=1024",
       "message_count": 6,
       "voice_seconds": 0,
-      "joined_at": "2021-09-19T16:44:21.391000"
+      "joined_at": "2021-09-19T16:44:21.391000",
+      "in_server": true
     },
     {
       "user_id": "453655108757225472",
@@ -930,7 +1045,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/453655108757225472/a3bbafe3d0c97cb0fb95ad7ddfbb806e.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2024-02-22T17:47:46.658000"
+      "joined_at": "2024-02-22T17:47:46.658000",
+      "in_server": true
     },
     {
       "user_id": "449521341985456129",
@@ -938,7 +1054,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/449521341985456129/1bf5aa162bc7eade547dd579163ff905.png?size=1024",
       "message_count": 0,
       "voice_seconds": 27208,
-      "joined_at": "2026-01-18T20:47:23.796000"
+      "joined_at": "2026-01-18T20:47:23.796000",
+      "in_server": true
     },
     {
       "user_id": "447402857424224276",
@@ -946,7 +1063,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/447402857424224276/0f35ca35524af38a4cc32d2067fb96b2.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-06-22T16:46:50.425000"
+      "joined_at": "2025-06-22T16:46:50.425000",
+      "in_server": true
     },
     {
       "user_id": "427470453767012362",
@@ -954,7 +1072,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/427470453767012362/4a844930cc9df1dd1205c96c85599e60.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-12-22T20:52:42.353000"
+      "joined_at": "2025-12-22T20:52:42.353000",
+      "in_server": true
     },
     {
       "user_id": "420578562500853760",
@@ -962,7 +1081,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/420578562500853760/3589d776f0ae0f9fc53fc2c6b969730a.png?size=1024",
       "message_count": 1,
       "voice_seconds": 1134,
-      "joined_at": "2023-06-21T17:48:26.554000"
+      "joined_at": "2023-06-21T17:48:26.554000",
+      "in_server": true
     },
     {
       "user_id": "373860714118643712",
@@ -970,7 +1090,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/373860714118643712/7633a80e134d98a6f8aafdc1108d5c0d.png?size=1024",
       "message_count": 5355,
       "voice_seconds": 538359,
-      "joined_at": "2021-10-11T11:42:42.299000"
+      "joined_at": "2021-10-11T11:42:42.299000",
+      "in_server": true
     },
     {
       "user_id": "362218109463166986",
@@ -978,7 +1099,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/362218109463166986/aef6ccffcc6751a6dd057700ce9bac95.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T19:00:01.115000"
+      "joined_at": "2021-10-13T19:00:01.115000",
+      "in_server": true
     },
     {
       "user_id": "353942346741710853",
@@ -986,7 +1108,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/353942346741710853/687522807155a05870ae6e66f099b2c0.png?size=1024",
       "message_count": 24,
       "voice_seconds": 12189,
-      "joined_at": "2021-09-16T16:49:31.688000"
+      "joined_at": "2021-09-16T16:49:31.688000",
+      "in_server": true
     },
     {
       "user_id": "338395892493189120",
@@ -994,7 +1117,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/338395892493189120/1098abdc322cc8734f82ac576c1d785f.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-01-26T20:37:44.060000"
+      "joined_at": "2022-01-26T20:37:44.060000",
+      "in_server": true
     },
     {
       "user_id": "329597389159792640",
@@ -1002,7 +1126,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/329597389159792640/e33f41688984b35c6f5023eba18ead1f.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-09-26T09:09:38.357000"
+      "joined_at": "2021-09-26T09:09:38.357000",
+      "in_server": true
     },
     {
       "user_id": "324609725134012418",
@@ -1010,7 +1135,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/324609725134012418/ef5571c786ba3f87a4afb6f77a3496e8.png?size=1024",
       "message_count": 589,
       "voice_seconds": 13131,
-      "joined_at": "2023-12-12T05:35:59.089000"
+      "joined_at": "2023-12-12T05:35:59.089000",
+      "in_server": true
     },
     {
       "user_id": "304315578037043210",
@@ -1018,7 +1144,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/304315578037043210/49e3ad0fe234d9b1f4942378e12267b4.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-04-01T09:37:09.705000"
+      "joined_at": "2026-04-01T09:37:09.705000",
+      "in_server": true
     },
     {
       "user_id": "283576328777629708",
@@ -1026,7 +1153,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/283576328777629708/2215e2d7871a4e63c257c36b8339cca3.png?size=1024",
       "message_count": 29,
       "voice_seconds": 34283,
-      "joined_at": "2021-10-15T22:34:42.805000"
+      "joined_at": "2021-10-15T22:34:42.805000",
+      "in_server": true
     },
     {
       "user_id": "282585212074983424",
@@ -1034,7 +1162,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/282585212074983424/550896518e03540b8f8274ea35ee73b1.png?size=1024",
       "message_count": 4,
       "voice_seconds": 27080,
-      "joined_at": "2021-10-11T11:16:12.349000"
+      "joined_at": "2021-10-11T11:16:12.349000",
+      "in_server": true
     },
     {
       "user_id": "265203243276173313",
@@ -1042,7 +1171,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/265203243276173313/b05d47d4b20e55c94435689e7b18c8a7.png?size=1024",
       "message_count": 7,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T14:06:49.991000"
+      "joined_at": "2021-10-13T14:06:49.991000",
+      "in_server": true
     },
     {
       "user_id": "265146624546701313",
@@ -1050,7 +1180,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/265146624546701313/f7f18242581f108d7e906d0c491c6acf.png?size=1024",
       "message_count": 85,
       "voice_seconds": 0,
-      "joined_at": "2022-12-28T18:54:56.733000"
+      "joined_at": "2022-12-28T18:54:56.733000",
+      "in_server": true
     },
     {
       "user_id": "263419396289069067",
@@ -1058,7 +1189,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/263419396289069067/9e63fac13815532d98aa89178a4555f9.png?size=1024",
       "message_count": 4,
       "voice_seconds": 7090,
-      "joined_at": "2021-10-09T16:17:35.075000"
+      "joined_at": "2021-10-09T16:17:35.075000",
+      "in_server": true
     },
     {
       "user_id": "256790338079948810",
@@ -1066,7 +1198,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/256790338079948810/7bce8c786da90d06c13ed548b7f87c07.png?size=1024",
       "message_count": 0,
       "voice_seconds": 32294,
-      "joined_at": "2022-10-11T17:17:32.138000"
+      "joined_at": "2022-10-11T17:17:32.138000",
+      "in_server": true
     },
     {
       "user_id": "207099916168855552",
@@ -1074,7 +1207,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/207099916168855552/2c27f57619c5ac11e0c5f6811c4953ea.png?size=1024",
       "message_count": 0,
       "voice_seconds": 85,
-      "joined_at": "2024-12-14T11:47:27.550000"
+      "joined_at": "2024-12-14T11:47:27.550000",
+      "in_server": true
     },
     {
       "user_id": "273068049299406849",
@@ -1082,7 +1216,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 12675,
-      "joined_at": "2021-09-22T18:03:14.873000"
+      "joined_at": "2021-09-22T18:03:14.873000",
+      "in_server": true
     },
     {
       "user_id": "680034128619765760",
@@ -1090,7 +1225,8 @@
       "avatar_url": null,
       "message_count": 257,
       "voice_seconds": 11149,
-      "joined_at": "2021-11-30T16:00:44.758000"
+      "joined_at": "2021-11-30T16:00:44.758000",
+      "in_server": false
     },
     {
       "user_id": "710029844733231134",
@@ -1098,7 +1234,8 @@
       "avatar_url": null,
       "message_count": 15859,
       "voice_seconds": 652962,
-      "joined_at": "2026-02-05T23:48:07.228000"
+      "joined_at": "2026-02-05T23:48:07.228000",
+      "in_server": false
     },
     {
       "user_id": "825031594955898951",
@@ -1106,7 +1243,8 @@
       "avatar_url": null,
       "message_count": 92,
       "voice_seconds": 88,
-      "joined_at": "2021-09-25T16:14:17.659000"
+      "joined_at": "2021-09-25T16:14:17.659000",
+      "in_server": false
     },
     {
       "user_id": "563740464407248916",
@@ -1114,7 +1252,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-14T15:43:29.069000"
+      "joined_at": "2021-10-14T15:43:29.069000",
+      "in_server": false
     },
     {
       "user_id": "780019392959348746",
@@ -1122,7 +1261,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-09-25T17:03:31.887000"
+      "joined_at": "2021-09-25T17:03:31.887000",
+      "in_server": false
     },
     {
       "user_id": "694195727194128454",
@@ -1130,7 +1270,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 2121,
-      "joined_at": "2021-09-25T20:12:37.659000"
+      "joined_at": "2021-09-25T20:12:37.659000",
+      "in_server": false
     },
     {
       "user_id": "736956869238718584",
@@ -1138,7 +1279,8 @@
       "avatar_url": null,
       "message_count": 54,
       "voice_seconds": 8214,
-      "joined_at": "2021-12-20T14:13:30.625000"
+      "joined_at": "2021-12-20T14:13:30.625000",
+      "in_server": false
     },
     {
       "user_id": "622577222078824450",
@@ -1146,7 +1288,8 @@
       "avatar_url": null,
       "message_count": 461,
       "voice_seconds": 0,
-      "joined_at": "2021-11-28T21:34:05.908000"
+      "joined_at": "2021-11-28T21:34:05.908000",
+      "in_server": false
     },
     {
       "user_id": "777241935488090142",
@@ -1154,7 +1297,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-02T15:55:15.235000"
+      "joined_at": "2021-10-02T15:55:15.235000",
+      "in_server": false
     },
     {
       "user_id": "790982990170947634",
@@ -1162,7 +1306,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2021-10-02T15:56:15.336000"
+      "joined_at": "2021-10-02T15:56:15.336000",
+      "in_server": true
     },
     {
       "user_id": "378899556148051979",
@@ -1170,7 +1315,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-02T23:23:17.477000"
+      "joined_at": "2021-10-02T23:23:17.477000",
+      "in_server": true
     },
     {
       "user_id": "599597858886254613",
@@ -1178,7 +1324,8 @@
       "avatar_url": null,
       "message_count": 15,
       "voice_seconds": 153319,
-      "joined_at": "2025-01-06T10:19:26.308000"
+      "joined_at": "2025-01-06T10:19:26.308000",
+      "in_server": false
     },
     {
       "user_id": "480066104333565962",
@@ -1186,7 +1333,8 @@
       "avatar_url": null,
       "message_count": 1471,
       "voice_seconds": 1093597,
-      "joined_at": "2021-10-07T15:57:13.810000"
+      "joined_at": "2021-10-07T15:57:13.810000",
+      "in_server": false
     },
     {
       "user_id": "895701387298631770",
@@ -1194,7 +1342,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-07T16:01:48.816000"
+      "joined_at": "2021-10-07T16:01:48.816000",
+      "in_server": false
     },
     {
       "user_id": "697123460874502174",
@@ -1202,7 +1351,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-07T16:36:03.808000"
+      "joined_at": "2021-10-07T16:36:03.808000",
+      "in_server": true
     },
     {
       "user_id": "770360113541283840",
@@ -1210,7 +1360,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1475,
-      "joined_at": "2021-10-09T13:40:48.918000"
+      "joined_at": "2021-10-09T13:40:48.918000",
+      "in_server": false
     },
     {
       "user_id": "558251603346456586",
@@ -1218,7 +1369,8 @@
       "avatar_url": null,
       "message_count": 687,
       "voice_seconds": 2407,
-      "joined_at": "2021-11-29T12:25:20.151000"
+      "joined_at": "2021-11-29T12:25:20.151000",
+      "in_server": false
     },
     {
       "user_id": "691071669342568541",
@@ -1226,7 +1378,8 @@
       "avatar_url": null,
       "message_count": 21,
       "voice_seconds": 393,
-      "joined_at": "2021-10-09T16:09:40.055000"
+      "joined_at": "2021-10-09T16:09:40.055000",
+      "in_server": true
     },
     {
       "user_id": "796745386744086578",
@@ -1234,7 +1387,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-09T16:17:20.076000"
+      "joined_at": "2021-10-09T16:17:20.076000",
+      "in_server": true
     },
     {
       "user_id": "856975598144192562",
@@ -1242,7 +1396,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 8585,
-      "joined_at": "2021-10-22T18:41:08.717000"
+      "joined_at": "2021-10-22T18:41:08.717000",
+      "in_server": false
     },
     {
       "user_id": "801415105228177429",
@@ -1250,7 +1405,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2243920,
-      "joined_at": "2022-04-18T19:22:59.278000"
+      "joined_at": "2022-04-18T19:22:59.278000",
+      "in_server": false
     },
     {
       "user_id": "833025986089713727",
@@ -1258,7 +1414,8 @@
       "avatar_url": null,
       "message_count": 22,
       "voice_seconds": 1163,
-      "joined_at": "2021-12-05T19:28:54.036000"
+      "joined_at": "2021-12-05T19:28:54.036000",
+      "in_server": false
     },
     {
       "user_id": "674656919490789377",
@@ -1266,7 +1423,8 @@
       "avatar_url": null,
       "message_count": 28,
       "voice_seconds": 8899,
-      "joined_at": "2021-10-10T16:44:35.999000"
+      "joined_at": "2021-10-10T16:44:35.999000",
+      "in_server": false
     },
     {
       "user_id": "543091080376221700",
@@ -1274,7 +1432,8 @@
       "avatar_url": null,
       "message_count": 122,
       "voice_seconds": 454665,
-      "joined_at": "2021-10-10T19:48:00.513000"
+      "joined_at": "2021-10-10T19:48:00.513000",
+      "in_server": false
     },
     {
       "user_id": "648954644818558996",
@@ -1282,7 +1441,8 @@
       "avatar_url": null,
       "message_count": 1056,
       "voice_seconds": 19580,
-      "joined_at": "2021-10-10T19:59:10.570000"
+      "joined_at": "2021-10-10T19:59:10.570000",
+      "in_server": true
     },
     {
       "user_id": "612301910887890944",
@@ -1290,7 +1450,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 8795,
-      "joined_at": "2021-10-10T20:48:55.579000"
+      "joined_at": "2021-10-10T20:48:55.579000",
+      "in_server": true
     },
     {
       "user_id": "828760506386743306",
@@ -1298,7 +1459,8 @@
       "avatar_url": null,
       "message_count": 33,
       "voice_seconds": 25262,
-      "joined_at": "2021-10-11T20:55:20.602000"
+      "joined_at": "2021-10-11T20:55:20.602000",
+      "in_server": false
     },
     {
       "user_id": "534718146922151941",
@@ -1306,7 +1468,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2689,
-      "joined_at": "2021-10-11T20:55:40.540000"
+      "joined_at": "2021-10-11T20:55:40.540000",
+      "in_server": false
     },
     {
       "user_id": "677559227736260661",
@@ -1314,7 +1477,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 39,
-      "joined_at": "2021-10-13T17:09:47.448000"
+      "joined_at": "2021-10-13T17:09:47.448000",
+      "in_server": false
     },
     {
       "user_id": "852945642388586518",
@@ -1322,7 +1486,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 150,
-      "joined_at": "2021-10-13T17:13:11.142000"
+      "joined_at": "2021-10-13T17:13:11.142000",
+      "in_server": true
     },
     {
       "user_id": "852935191227662397",
@@ -1330,7 +1495,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 80,
-      "joined_at": "2021-10-13T17:15:01.165000"
+      "joined_at": "2021-10-13T17:15:01.165000",
+      "in_server": false
     },
     {
       "user_id": "812710496582500402",
@@ -1338,7 +1504,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T17:54:56.151000"
+      "joined_at": "2021-10-13T17:54:56.151000",
+      "in_server": false
     },
     {
       "user_id": "318364636883976192",
@@ -1346,7 +1513,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T18:58:36.126000"
+      "joined_at": "2021-10-13T18:58:36.126000",
+      "in_server": false
     },
     {
       "user_id": "781878774878044180",
@@ -1354,7 +1522,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T18:58:56.088000"
+      "joined_at": "2021-10-13T18:58:56.088000",
+      "in_server": true
     },
     {
       "user_id": "847590517322940446",
@@ -1362,7 +1531,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T18:59:06.153000"
+      "joined_at": "2021-10-13T18:59:06.153000",
+      "in_server": false
     },
     {
       "user_id": "448471558034292746",
@@ -1370,7 +1540,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-13T18:59:21.126000"
+      "joined_at": "2021-10-13T18:59:21.126000",
+      "in_server": false
     },
     {
       "user_id": "803991530732781599",
@@ -1378,7 +1549,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 166786,
-      "joined_at": "2021-10-14T15:40:08.876000"
+      "joined_at": "2021-10-14T15:40:08.876000",
+      "in_server": true
     },
     {
       "user_id": "658046435018932227",
@@ -1386,7 +1558,8 @@
       "avatar_url": null,
       "message_count": 6,
       "voice_seconds": 0,
-      "joined_at": "2021-10-18T15:08:52.880000"
+      "joined_at": "2021-10-18T15:08:52.880000",
+      "in_server": false
     },
     {
       "user_id": "346613861274615808",
@@ -1394,7 +1567,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-19T04:10:38.563000"
+      "joined_at": "2021-10-19T04:10:38.563000",
+      "in_server": false
     },
     {
       "user_id": "624903518045732864",
@@ -1402,7 +1576,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 212699,
-      "joined_at": "2021-10-19T15:11:12.085000"
+      "joined_at": "2021-10-19T15:11:12.085000",
+      "in_server": false
     },
     {
       "user_id": "817415736594268232",
@@ -1410,7 +1585,8 @@
       "avatar_url": null,
       "message_count": 5,
       "voice_seconds": 5730,
-      "joined_at": "2021-10-21T15:18:59.824000"
+      "joined_at": "2021-10-21T15:18:59.824000",
+      "in_server": false
     },
     {
       "user_id": "761269744014983179",
@@ -1418,7 +1594,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 25202,
-      "joined_at": "2023-05-24T12:56:29.375000"
+      "joined_at": "2023-05-24T12:56:29.375000",
+      "in_server": false
     },
     {
       "user_id": "749648951044472903",
@@ -1426,7 +1603,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-10-27T15:01:11.075000"
+      "joined_at": "2021-10-27T15:01:11.075000",
+      "in_server": false
     },
     {
       "user_id": "768392187817230338",
@@ -1434,7 +1612,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 4,
-      "joined_at": "2021-10-31T17:25:35.881000"
+      "joined_at": "2021-10-31T17:25:35.881000",
+      "in_server": true
     },
     {
       "user_id": "610542539329765436",
@@ -1442,7 +1621,8 @@
       "avatar_url": null,
       "message_count": 1465,
       "voice_seconds": 168749,
-      "joined_at": "2022-04-05T14:49:34.299000"
+      "joined_at": "2022-04-05T14:49:34.299000",
+      "in_server": true
     },
     {
       "user_id": "721457349788827741",
@@ -1450,7 +1630,8 @@
       "avatar_url": null,
       "message_count": 3,
       "voice_seconds": 75657,
-      "joined_at": "2021-11-01T15:54:07.751000"
+      "joined_at": "2021-11-01T15:54:07.751000",
+      "in_server": true
     },
     {
       "user_id": "587651015210172456",
@@ -1458,7 +1639,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 29981,
-      "joined_at": "2021-11-01T16:18:07.761000"
+      "joined_at": "2021-11-01T16:18:07.761000",
+      "in_server": false
     },
     {
       "user_id": "884775506828984370",
@@ -1466,7 +1648,8 @@
       "avatar_url": null,
       "message_count": 72,
       "voice_seconds": 1788,
-      "joined_at": "2021-11-03T16:48:04.529000"
+      "joined_at": "2021-11-03T16:48:04.529000",
+      "in_server": false
     },
     {
       "user_id": "784538504104640562",
@@ -1474,7 +1657,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 7425,
-      "joined_at": "2021-11-04T23:17:01.822000"
+      "joined_at": "2021-11-04T23:17:01.822000",
+      "in_server": false
     },
     {
       "user_id": "769515059780124674",
@@ -1482,7 +1666,8 @@
       "avatar_url": null,
       "message_count": 6,
       "voice_seconds": 0,
-      "joined_at": "2021-11-05T23:08:23.658000"
+      "joined_at": "2021-11-05T23:08:23.658000",
+      "in_server": false
     },
     {
       "user_id": "322301820045099008",
@@ -1490,7 +1675,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4,
-      "joined_at": "2021-11-06T15:52:43.904000"
+      "joined_at": "2021-11-06T15:52:43.904000",
+      "in_server": false
     },
     {
       "user_id": "493642871027531787",
@@ -1498,7 +1684,8 @@
       "avatar_url": null,
       "message_count": 3,
       "voice_seconds": 0,
-      "joined_at": "2021-11-06T20:20:18.895000"
+      "joined_at": "2021-11-06T20:20:18.895000",
+      "in_server": false
     },
     {
       "user_id": "555463210728161281",
@@ -1506,7 +1693,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-11-06T21:08:58.366000"
+      "joined_at": "2021-11-06T21:08:58.366000",
+      "in_server": true
     },
     {
       "user_id": "613319020166381572",
@@ -1514,7 +1702,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-11-06T22:09:03.472000"
+      "joined_at": "2021-11-06T22:09:03.472000",
+      "in_server": false
     },
     {
       "user_id": "839084787960381461",
@@ -1522,7 +1711,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 8259,
-      "joined_at": "2021-11-07T18:22:32.260000"
+      "joined_at": "2021-11-07T18:22:32.260000",
+      "in_server": true
     },
     {
       "user_id": "821409268732264498",
@@ -1530,7 +1720,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-11-08T21:37:27.740000"
+      "joined_at": "2021-11-08T21:37:27.740000",
+      "in_server": false
     },
     {
       "user_id": "908758491215331428",
@@ -1538,7 +1729,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 792,
-      "joined_at": "2021-11-12T16:42:00.495000"
+      "joined_at": "2021-11-12T16:42:00.495000",
+      "in_server": false
     },
     {
       "user_id": "754783247161884813",
@@ -1546,7 +1738,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 118777,
-      "joined_at": "2021-11-12T16:50:10.573000"
+      "joined_at": "2021-11-12T16:50:10.573000",
+      "in_server": true
     },
     {
       "user_id": "360890813536010251",
@@ -1554,7 +1747,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2021-11-12T18:44:15.767000"
+      "joined_at": "2021-11-12T18:44:15.767000",
+      "in_server": true
     },
     {
       "user_id": "349911355937128448",
@@ -1562,7 +1756,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 197348,
-      "joined_at": "2021-11-14T15:13:45.363000"
+      "joined_at": "2021-11-14T15:13:45.363000",
+      "in_server": false
     },
     {
       "user_id": "454706438112280596",
@@ -1570,7 +1765,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-11-19T12:03:09.612000"
+      "joined_at": "2021-11-19T12:03:09.612000",
+      "in_server": false
     },
     {
       "user_id": "280098151661174795",
@@ -1578,7 +1774,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 2070,
-      "joined_at": "2021-11-24T19:07:01.683000"
+      "joined_at": "2021-11-24T19:07:01.683000",
+      "in_server": false
     },
     {
       "user_id": "693758717023354881",
@@ -1586,7 +1783,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1895,
-      "joined_at": "2021-11-23T20:20:02.185000"
+      "joined_at": "2021-11-23T20:20:02.185000",
+      "in_server": false
     },
     {
       "user_id": "648503587244212230",
@@ -1594,7 +1792,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 8,
-      "joined_at": "2021-11-28T09:09:23.814000"
+      "joined_at": "2021-11-28T09:09:23.814000",
+      "in_server": false
     },
     {
       "user_id": "900367782665916417",
@@ -1602,7 +1801,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 135,
-      "joined_at": "2021-12-01T17:09:23.636000"
+      "joined_at": "2021-12-01T17:09:23.636000",
+      "in_server": false
     },
     {
       "user_id": "465926797536657409",
@@ -1610,7 +1810,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-03T21:14:03.453000"
+      "joined_at": "2021-12-03T21:14:03.453000",
+      "in_server": false
     },
     {
       "user_id": "910286085240799242",
@@ -1618,7 +1819,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 337584,
-      "joined_at": "2021-12-04T12:32:09.082000"
+      "joined_at": "2021-12-04T12:32:09.082000",
+      "in_server": false
     },
     {
       "user_id": "895327673356804126",
@@ -1626,7 +1828,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 92188,
-      "joined_at": "2021-12-04T13:23:19.084000"
+      "joined_at": "2021-12-04T13:23:19.084000",
+      "in_server": true
     },
     {
       "user_id": "490414724228579346",
@@ -1634,7 +1837,8 @@
       "avatar_url": null,
       "message_count": 10,
       "voice_seconds": 23676,
-      "joined_at": "2021-12-04T18:58:34.089000"
+      "joined_at": "2021-12-04T18:58:34.089000",
+      "in_server": false
     },
     {
       "user_id": "898939072842706966",
@@ -1642,7 +1846,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 64238,
-      "joined_at": "2021-12-04T23:27:44.125000"
+      "joined_at": "2021-12-04T23:27:44.125000",
+      "in_server": false
     },
     {
       "user_id": "764446812215967765",
@@ -1650,7 +1855,8 @@
       "avatar_url": null,
       "message_count": 23,
       "voice_seconds": 7075,
-      "joined_at": "2021-12-06T10:13:39.139000"
+      "joined_at": "2021-12-06T10:13:39.139000",
+      "in_server": false
     },
     {
       "user_id": "439764074788814848",
@@ -1658,7 +1864,8 @@
       "avatar_url": null,
       "message_count": 179,
       "voice_seconds": 44696,
-      "joined_at": "2021-12-06T12:15:04.123000"
+      "joined_at": "2021-12-06T12:15:04.123000",
+      "in_server": false
     },
     {
       "user_id": "918502717553516634",
@@ -1666,7 +1873,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4,
-      "joined_at": "2021-12-09T14:10:22.220000"
+      "joined_at": "2021-12-09T14:10:22.220000",
+      "in_server": false
     },
     {
       "user_id": "719538347260772393",
@@ -1674,7 +1882,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1634,
-      "joined_at": "2021-12-09T19:29:42.260000"
+      "joined_at": "2021-12-09T19:29:42.260000",
+      "in_server": true
     },
     {
       "user_id": "793271454304174140",
@@ -1682,7 +1891,8 @@
       "avatar_url": null,
       "message_count": 18,
       "voice_seconds": 8247,
-      "joined_at": "2021-12-11T16:07:32.217000"
+      "joined_at": "2021-12-11T16:07:32.217000",
+      "in_server": true
     },
     {
       "user_id": "701407111116226641",
@@ -1690,7 +1900,8 @@
       "avatar_url": null,
       "message_count": 8,
       "voice_seconds": 25,
-      "joined_at": "2021-12-11T22:30:12.222000"
+      "joined_at": "2021-12-11T22:30:12.222000",
+      "in_server": false
     },
     {
       "user_id": "919649969118511104",
@@ -1698,7 +1909,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5280,
-      "joined_at": "2021-12-12T18:34:52.249000"
+      "joined_at": "2021-12-12T18:34:52.249000",
+      "in_server": false
     },
     {
       "user_id": "319091328233373696",
@@ -1706,7 +1918,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2435,
-      "joined_at": "2021-12-14T14:50:38.803000"
+      "joined_at": "2021-12-14T14:50:38.803000",
+      "in_server": false
     },
     {
       "user_id": "727153650035720312",
@@ -1714,7 +1927,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 59,
-      "joined_at": "2021-12-16T19:20:05.867000"
+      "joined_at": "2021-12-16T19:20:05.867000",
+      "in_server": false
     },
     {
       "user_id": "566247652748951552",
@@ -1722,7 +1936,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 1634,
-      "joined_at": "2021-12-17T08:19:35.871000"
+      "joined_at": "2021-12-17T08:19:35.871000",
+      "in_server": false
     },
     {
       "user_id": "632973850853769221",
@@ -1730,7 +1945,8 @@
       "avatar_url": null,
       "message_count": 352,
       "voice_seconds": 55545,
-      "joined_at": "2021-12-17T20:31:40.656000"
+      "joined_at": "2021-12-17T20:31:40.656000",
+      "in_server": false
     },
     {
       "user_id": "610927359603900453",
@@ -1738,7 +1954,8 @@
       "avatar_url": null,
       "message_count": 27,
       "voice_seconds": 66877,
-      "joined_at": "2021-12-17T22:55:05.622000"
+      "joined_at": "2021-12-17T22:55:05.622000",
+      "in_server": false
     },
     {
       "user_id": "771081402040844349",
@@ -1746,7 +1963,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2021-12-18T16:31:40.699000"
+      "joined_at": "2021-12-18T16:31:40.699000",
+      "in_server": false
     },
     {
       "user_id": "738685145883869184",
@@ -1754,7 +1972,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-18T16:32:00.738000"
+      "joined_at": "2021-12-18T16:32:00.738000",
+      "in_server": false
     },
     {
       "user_id": "589151153510678539",
@@ -1762,7 +1981,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-18T16:41:40.567000"
+      "joined_at": "2021-12-18T16:41:40.567000",
+      "in_server": false
     },
     {
       "user_id": "769973508327211019",
@@ -1770,7 +1990,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-22T19:46:18.194000"
+      "joined_at": "2021-12-22T19:46:18.194000",
+      "in_server": false
     },
     {
       "user_id": "923320440519282728",
@@ -1778,7 +1999,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-22T21:10:13.241000"
+      "joined_at": "2021-12-22T21:10:13.241000",
+      "in_server": false
     },
     {
       "user_id": "361448420965351424",
@@ -1786,7 +2008,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-24T20:26:58.239000"
+      "joined_at": "2021-12-24T20:26:58.239000",
+      "in_server": false
     },
     {
       "user_id": "511610443446616064",
@@ -1794,7 +2017,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 10195,
-      "joined_at": "2021-12-24T20:27:03.271000"
+      "joined_at": "2021-12-24T20:27:03.271000",
+      "in_server": false
     },
     {
       "user_id": "779816760764923926",
@@ -1802,7 +2026,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 141819,
-      "joined_at": "2021-12-24T20:49:58.254000"
+      "joined_at": "2021-12-24T20:49:58.254000",
+      "in_server": false
     },
     {
       "user_id": "736366306206416926",
@@ -1810,7 +2035,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2021-12-24T21:06:38.780000"
+      "joined_at": "2021-12-24T21:06:38.780000",
+      "in_server": false
     },
     {
       "user_id": "506478855377256470",
@@ -1818,7 +2044,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2342,
-      "joined_at": "2021-12-24T21:42:58.285000"
+      "joined_at": "2021-12-24T21:42:58.285000",
+      "in_server": false
     },
     {
       "user_id": "467984297111060481",
@@ -1826,7 +2053,8 @@
       "avatar_url": null,
       "message_count": 8,
       "voice_seconds": 0,
-      "joined_at": "2021-12-25T09:03:53.245000"
+      "joined_at": "2021-12-25T09:03:53.245000",
+      "in_server": false
     },
     {
       "user_id": "751045189719687228",
@@ -1834,7 +2062,8 @@
       "avatar_url": null,
       "message_count": 28,
       "voice_seconds": 7409,
-      "joined_at": "2021-12-25T17:11:43.154000"
+      "joined_at": "2021-12-25T17:11:43.154000",
+      "in_server": true
     },
     {
       "user_id": "779678643269009419",
@@ -1842,7 +2071,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1814,
-      "joined_at": "2021-12-29T13:59:06.675000"
+      "joined_at": "2021-12-29T13:59:06.675000",
+      "in_server": false
     },
     {
       "user_id": "894720781890781184",
@@ -1850,7 +2080,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2021-12-30T16:18:56.663000"
+      "joined_at": "2021-12-30T16:18:56.663000",
+      "in_server": false
     },
     {
       "user_id": "476113310316625920",
@@ -1858,7 +2089,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 275,
-      "joined_at": "2021-12-31T12:48:11.681000"
+      "joined_at": "2021-12-31T12:48:11.681000",
+      "in_server": true
     },
     {
       "user_id": "733230204360720424",
@@ -1866,7 +2098,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2022-01-02T16:12:16.677000"
+      "joined_at": "2022-01-02T16:12:16.677000",
+      "in_server": false
     },
     {
       "user_id": "714135110810861651",
@@ -1874,7 +2107,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-01-03T20:55:31.654000"
+      "joined_at": "2022-01-03T20:55:31.654000",
+      "in_server": false
     },
     {
       "user_id": "869671609210916944",
@@ -1882,7 +2116,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-01-04T23:06:37.188000"
+      "joined_at": "2022-01-04T23:06:37.188000",
+      "in_server": false
     },
     {
       "user_id": "279735041712455681",
@@ -1890,7 +2125,8 @@
       "avatar_url": null,
       "message_count": 47,
       "voice_seconds": 22510,
-      "joined_at": "2022-01-07T21:34:18.959000"
+      "joined_at": "2022-01-07T21:34:18.959000",
+      "in_server": false
     },
     {
       "user_id": "629411861208629248",
@@ -1898,7 +2134,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5608,
-      "joined_at": "2022-01-08T23:23:38.479000"
+      "joined_at": "2022-01-08T23:23:38.479000",
+      "in_server": false
     },
     {
       "user_id": "790885154147139584",
@@ -1906,7 +2143,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-01-10T11:08:03.955000"
+      "joined_at": "2022-01-10T11:08:03.955000",
+      "in_server": true
     },
     {
       "user_id": "240865222406045707",
@@ -1914,7 +2152,8 @@
       "avatar_url": null,
       "message_count": 535,
       "voice_seconds": 11070,
-      "joined_at": "2025-08-19T10:42:07.257000"
+      "joined_at": "2025-08-19T10:42:07.257000",
+      "in_server": false
     },
     {
       "user_id": "749745432397086742",
@@ -1922,7 +2161,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 3744,
-      "joined_at": "2022-02-01T19:17:31.818000"
+      "joined_at": "2022-02-01T19:17:31.818000",
+      "in_server": false
     },
     {
       "user_id": "843075465455599638",
@@ -1930,7 +2170,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 309,
-      "joined_at": "2022-01-26T16:52:35.466000"
+      "joined_at": "2022-01-26T16:52:35.466000",
+      "in_server": false
     },
     {
       "user_id": "784060557216972820",
@@ -1938,7 +2179,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-01-28T13:51:43.857000"
+      "joined_at": "2022-01-28T13:51:43.857000",
+      "in_server": false
     },
     {
       "user_id": "936930719236784188",
@@ -1946,7 +2188,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 102156,
-      "joined_at": "2022-01-29T10:35:56.826000"
+      "joined_at": "2022-01-29T10:35:56.826000",
+      "in_server": false
     },
     {
       "user_id": "899210323897225216",
@@ -1954,7 +2197,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 8618,
-      "joined_at": "2022-02-01T14:17:03.432000"
+      "joined_at": "2022-02-01T14:17:03.432000",
+      "in_server": false
     },
     {
       "user_id": "938123296807981076",
@@ -1962,7 +2206,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1617,
-      "joined_at": "2022-02-01T17:29:26.776000"
+      "joined_at": "2022-02-01T17:29:26.776000",
+      "in_server": true
     },
     {
       "user_id": "934521341774807131",
@@ -1970,7 +2215,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4225,
-      "joined_at": "2022-02-01T17:33:01.687000"
+      "joined_at": "2022-02-01T17:33:01.687000",
+      "in_server": false
     },
     {
       "user_id": "938345919877881886",
@@ -1978,7 +2224,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 485,
-      "joined_at": "2022-02-02T08:17:25.555000"
+      "joined_at": "2022-02-02T08:17:25.555000",
+      "in_server": true
     },
     {
       "user_id": "632971027592249344",
@@ -1986,7 +2233,8 @@
       "avatar_url": null,
       "message_count": 188,
       "voice_seconds": 14744,
-      "joined_at": "2022-02-02T17:08:25.337000"
+      "joined_at": "2022-02-02T17:08:25.337000",
+      "in_server": false
     },
     {
       "user_id": "476493343707234315",
@@ -1994,7 +2242,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 6463,
-      "joined_at": "2022-02-02T20:18:06.222000"
+      "joined_at": "2022-02-02T20:18:06.222000",
+      "in_server": false
     },
     {
       "user_id": "560479076096278558",
@@ -2002,7 +2251,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1359,
-      "joined_at": "2022-02-03T17:38:14.958000"
+      "joined_at": "2022-02-03T17:38:14.958000",
+      "in_server": false
     },
     {
       "user_id": "767000943044329474",
@@ -2010,7 +2260,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 4435,
-      "joined_at": "2022-02-03T17:42:44.965000"
+      "joined_at": "2022-02-03T17:42:44.965000",
+      "in_server": true
     },
     {
       "user_id": "260788531788513280",
@@ -2018,7 +2269,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 1429,
-      "joined_at": "2022-02-05T17:35:10.899000"
+      "joined_at": "2022-02-05T17:35:10.899000",
+      "in_server": false
     },
     {
       "user_id": "717082777442320525",
@@ -2026,7 +2278,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2022-02-08T18:49:24.089000"
+      "joined_at": "2022-02-08T18:49:24.089000",
+      "in_server": false
     },
     {
       "user_id": "513277171117064192",
@@ -2034,7 +2287,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 9102,
-      "joined_at": "2022-02-10T19:00:40.771000"
+      "joined_at": "2022-02-10T19:00:40.771000",
+      "in_server": false
     },
     {
       "user_id": "723777194458873958",
@@ -2042,7 +2296,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1005,
-      "joined_at": "2022-02-11T21:51:25.966000"
+      "joined_at": "2022-02-11T21:51:25.966000",
+      "in_server": true
     },
     {
       "user_id": "262166129911267328",
@@ -2050,7 +2305,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-11T21:51:30.862000"
+      "joined_at": "2022-02-11T21:51:30.862000",
+      "in_server": true
     },
     {
       "user_id": "936553865883574302",
@@ -2058,7 +2314,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 15,
-      "joined_at": "2022-02-13T16:55:26.088000"
+      "joined_at": "2022-02-13T16:55:26.088000",
+      "in_server": false
     },
     {
       "user_id": "305610605069598730",
@@ -2066,7 +2323,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2125,
-      "joined_at": "2022-02-16T21:39:54.469000"
+      "joined_at": "2022-02-16T21:39:54.469000",
+      "in_server": false
     },
     {
       "user_id": "583563479580147712",
@@ -2074,7 +2332,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-17T17:01:28.557000"
+      "joined_at": "2022-02-17T17:01:28.557000",
+      "in_server": false
     },
     {
       "user_id": "335736620680478720",
@@ -2082,7 +2341,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-20T15:15:07.839000"
+      "joined_at": "2022-02-20T15:15:07.839000",
+      "in_server": false
     },
     {
       "user_id": "828298228725972993",
@@ -2090,7 +2350,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-02-22T12:04:45.348000"
+      "joined_at": "2022-02-22T12:04:45.348000",
+      "in_server": false
     },
     {
       "user_id": "703937372404056164",
@@ -2098,7 +2359,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2022-02-22T12:07:06.936000"
+      "joined_at": "2022-02-22T12:07:06.936000",
+      "in_server": false
     },
     {
       "user_id": "926588215199170660",
@@ -2106,7 +2368,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 23,
-      "joined_at": "2022-02-22T16:23:29.878000"
+      "joined_at": "2022-02-22T16:23:29.878000",
+      "in_server": false
     },
     {
       "user_id": "701808166924714046",
@@ -2114,7 +2377,8 @@
       "avatar_url": null,
       "message_count": 4915,
       "voice_seconds": 1085186,
-      "joined_at": "2022-03-03T20:12:20.673000"
+      "joined_at": "2022-03-03T20:12:20.673000",
+      "in_server": false
     },
     {
       "user_id": "949249854801068093",
@@ -2122,7 +2386,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-03-04T10:20:39.673000"
+      "joined_at": "2022-03-04T10:20:39.673000",
+      "in_server": false
     },
     {
       "user_id": "942159946676588654",
@@ -2130,7 +2395,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4993,
-      "joined_at": "2022-03-05T15:38:21.091000"
+      "joined_at": "2022-03-05T15:38:21.091000",
+      "in_server": false
     },
     {
       "user_id": "431483287395893259",
@@ -2138,7 +2404,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-03-09T17:50:50.949000"
+      "joined_at": "2022-03-09T17:50:50.949000",
+      "in_server": false
     },
     {
       "user_id": "637911963795718154",
@@ -2146,7 +2413,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2023-01-16T20:21:50.288000"
+      "joined_at": "2023-01-16T20:21:50.288000",
+      "in_server": false
     },
     {
       "user_id": "855178964482261042",
@@ -2154,7 +2422,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5237,
-      "joined_at": "2022-03-10T18:53:31.844000"
+      "joined_at": "2022-03-10T18:53:31.844000",
+      "in_server": false
     },
     {
       "user_id": "902586423885062174",
@@ -2162,7 +2431,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 30,
-      "joined_at": "2022-03-11T18:39:02.173000"
+      "joined_at": "2022-03-11T18:39:02.173000",
+      "in_server": false
     },
     {
       "user_id": "953350019161935952",
@@ -2170,7 +2440,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 410,
-      "joined_at": "2022-03-15T17:57:15.656000"
+      "joined_at": "2022-03-15T17:57:15.656000",
+      "in_server": false
     },
     {
       "user_id": "788238297360629760",
@@ -2178,7 +2449,8 @@
       "avatar_url": null,
       "message_count": 4,
       "voice_seconds": 0,
-      "joined_at": "2022-04-07T15:39:53.351000"
+      "joined_at": "2022-04-07T15:39:53.351000",
+      "in_server": false
     },
     {
       "user_id": "730175823574728736",
@@ -2186,7 +2458,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-07T15:42:43.351000"
+      "joined_at": "2022-04-07T15:42:43.351000",
+      "in_server": false
     },
     {
       "user_id": "908050372873056256",
@@ -2194,7 +2467,8 @@
       "avatar_url": null,
       "message_count": 8,
       "voice_seconds": 0,
-      "joined_at": "2022-04-14T12:08:43.788000"
+      "joined_at": "2022-04-14T12:08:43.788000",
+      "in_server": true
     },
     {
       "user_id": "727630905551618184",
@@ -2202,7 +2476,8 @@
       "avatar_url": null,
       "message_count": 16,
       "voice_seconds": 0,
-      "joined_at": "2022-04-14T12:46:30.021000"
+      "joined_at": "2022-04-14T12:46:30.021000",
+      "in_server": false
     },
     {
       "user_id": "845561276319268894",
@@ -2210,7 +2485,8 @@
       "avatar_url": null,
       "message_count": 5,
       "voice_seconds": 8409,
-      "joined_at": "2022-04-15T13:40:36.356000"
+      "joined_at": "2022-04-15T13:40:36.356000",
+      "in_server": false
     },
     {
       "user_id": "576716803565158400",
@@ -2218,7 +2494,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-21T16:35:41.643000"
+      "joined_at": "2022-04-21T16:35:41.643000",
+      "in_server": true
     },
     {
       "user_id": "887379973873233960",
@@ -2226,7 +2503,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-21T17:01:21.945000"
+      "joined_at": "2022-04-21T17:01:21.945000",
+      "in_server": false
     },
     {
       "user_id": "514847831589388298",
@@ -2234,7 +2512,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-21T19:56:56.145000"
+      "joined_at": "2022-04-21T19:56:56.145000",
+      "in_server": false
     },
     {
       "user_id": "546741375471845376",
@@ -2242,7 +2521,8 @@
       "avatar_url": null,
       "message_count": 4,
       "voice_seconds": 0,
-      "joined_at": "2022-04-21T21:37:04.972000"
+      "joined_at": "2022-04-21T21:37:04.972000",
+      "in_server": true
     },
     {
       "user_id": "829811376079634463",
@@ -2250,7 +2530,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 17840,
-      "joined_at": "2022-04-22T17:06:47.179000"
+      "joined_at": "2022-04-22T17:06:47.179000",
+      "in_server": true
     },
     {
       "user_id": "853163288233115649",
@@ -2258,7 +2539,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 1904,
-      "joined_at": "2022-08-28T10:14:06.587000"
+      "joined_at": "2022-08-28T10:14:06.587000",
+      "in_server": false
     },
     {
       "user_id": "863148014008926291",
@@ -2266,7 +2548,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-04-29T21:18:26.855000"
+      "joined_at": "2022-04-29T21:18:26.855000",
+      "in_server": false
     },
     {
       "user_id": "426819653483102218",
@@ -2274,7 +2557,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-05-01T11:23:58.273000"
+      "joined_at": "2022-05-01T11:23:58.273000",
+      "in_server": true
     },
     {
       "user_id": "799253745958649877",
@@ -2282,7 +2566,8 @@
       "avatar_url": null,
       "message_count": 1107,
       "voice_seconds": 92098,
-      "joined_at": "2022-05-06T17:14:41.491000"
+      "joined_at": "2022-05-06T17:14:41.491000",
+      "in_server": false
     },
     {
       "user_id": "926925271892885574",
@@ -2290,7 +2575,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 24778,
-      "joined_at": "2022-05-18T18:41:34.637000"
+      "joined_at": "2022-05-18T18:41:34.637000",
+      "in_server": false
     },
     {
       "user_id": "950749567756959784",
@@ -2298,7 +2584,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5268,
-      "joined_at": "2022-05-23T19:01:27.936000"
+      "joined_at": "2022-05-23T19:01:27.936000",
+      "in_server": false
     },
     {
       "user_id": "725948693928476692",
@@ -2306,7 +2593,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 15189,
-      "joined_at": "2022-08-19T20:18:31.885000"
+      "joined_at": "2022-08-19T20:18:31.885000",
+      "in_server": false
     },
     {
       "user_id": "796068087694098592",
@@ -2314,7 +2602,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-05-24T21:06:19.134000"
+      "joined_at": "2022-05-24T21:06:19.134000",
+      "in_server": false
     },
     {
       "user_id": "292802050109210627",
@@ -2322,7 +2611,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2715,
-      "joined_at": "2022-05-31T17:58:56.948000"
+      "joined_at": "2022-05-31T17:58:56.948000",
+      "in_server": false
     },
     {
       "user_id": "703918044145123428",
@@ -2330,7 +2620,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 35,
-      "joined_at": "2022-05-26T21:09:38.848000"
+      "joined_at": "2022-05-26T21:09:38.848000",
+      "in_server": false
     },
     {
       "user_id": "789117441686634506",
@@ -2338,7 +2629,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 17013,
-      "joined_at": "2022-05-28T14:59:44.452000"
+      "joined_at": "2022-05-28T14:59:44.452000",
+      "in_server": false
     },
     {
       "user_id": "851172368843538433",
@@ -2346,7 +2638,8 @@
       "avatar_url": null,
       "message_count": 25,
       "voice_seconds": 37981,
-      "joined_at": "2026-06-27T22:47:06.072000"
+      "joined_at": "2026-06-27T22:47:06.072000",
+      "in_server": false
     },
     {
       "user_id": "647115003819982848",
@@ -2354,7 +2647,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5565,
-      "joined_at": "2022-05-28T18:54:47.463000"
+      "joined_at": "2022-05-28T18:54:47.463000",
+      "in_server": false
     },
     {
       "user_id": "665973804966740004",
@@ -2362,7 +2656,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2849,
-      "joined_at": "2022-05-29T15:16:43.023000"
+      "joined_at": "2022-05-29T15:16:43.023000",
+      "in_server": true
     },
     {
       "user_id": "967758330317635654",
@@ -2370,7 +2665,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 34802,
-      "joined_at": "2023-06-21T17:48:58.379000"
+      "joined_at": "2023-06-21T17:48:58.379000",
+      "in_server": false
     },
     {
       "user_id": "806831634174574602",
@@ -2378,7 +2674,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-06-02T16:39:09.169000"
+      "joined_at": "2022-06-02T16:39:09.169000",
+      "in_server": false
     },
     {
       "user_id": "889545251100975194",
@@ -2386,7 +2683,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 10571,
-      "joined_at": "2023-01-24T18:28:26.140000"
+      "joined_at": "2023-01-24T18:28:26.140000",
+      "in_server": false
     },
     {
       "user_id": "976864089521401976",
@@ -2394,7 +2692,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 158926,
-      "joined_at": "2022-06-04T19:22:57.648000"
+      "joined_at": "2022-06-04T19:22:57.648000",
+      "in_server": true
     },
     {
       "user_id": "949624543151026217",
@@ -2402,7 +2701,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 702,
-      "joined_at": "2022-06-12T15:16:14.433000"
+      "joined_at": "2022-06-12T15:16:14.433000",
+      "in_server": false
     },
     {
       "user_id": "983372693564960819",
@@ -2410,7 +2710,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 10194,
-      "joined_at": "2022-12-06T08:28:24.102000"
+      "joined_at": "2022-12-06T08:28:24.102000",
+      "in_server": false
     },
     {
       "user_id": "400525442274295808",
@@ -2418,7 +2719,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-06-29T22:07:18.565000"
+      "joined_at": "2022-06-29T22:07:18.565000",
+      "in_server": false
     },
     {
       "user_id": "926246923147546655",
@@ -2426,7 +2728,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-06-30T10:37:19.766000"
+      "joined_at": "2022-06-30T10:37:19.766000",
+      "in_server": false
     },
     {
       "user_id": "855775392111001601",
@@ -2434,7 +2737,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-05T17:46:13.030000"
+      "joined_at": "2022-07-05T17:46:13.030000",
+      "in_server": false
     },
     {
       "user_id": "629330435801088000",
@@ -2442,7 +2746,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-07T16:00:08.949000"
+      "joined_at": "2022-07-07T16:00:08.949000",
+      "in_server": true
     },
     {
       "user_id": "791681836312428595",
@@ -2450,7 +2755,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-08T11:51:16.549000"
+      "joined_at": "2022-07-08T11:51:16.549000",
+      "in_server": false
     },
     {
       "user_id": "981647343554273311",
@@ -2458,7 +2764,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 22025,
-      "joined_at": "2022-07-14T18:04:37.235000"
+      "joined_at": "2022-07-14T18:04:37.235000",
+      "in_server": false
     },
     {
       "user_id": "876882004480786434",
@@ -2466,7 +2773,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 65,
-      "joined_at": "2022-07-14T18:38:59.359000"
+      "joined_at": "2022-07-14T18:38:59.359000",
+      "in_server": false
     },
     {
       "user_id": "406759673673285632",
@@ -2474,7 +2782,8 @@
       "avatar_url": null,
       "message_count": 14,
       "voice_seconds": 745,
-      "joined_at": "2022-07-15T12:21:15.882000"
+      "joined_at": "2022-07-15T12:21:15.882000",
+      "in_server": false
     },
     {
       "user_id": "438387091206963200",
@@ -2482,7 +2791,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T12:23:45.966000"
+      "joined_at": "2022-07-15T12:23:45.966000",
+      "in_server": true
     },
     {
       "user_id": "910818310453592104",
@@ -2490,7 +2800,8 @@
       "avatar_url": null,
       "message_count": 8,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T19:02:31.794000"
+      "joined_at": "2022-07-15T19:02:31.794000",
+      "in_server": false
     },
     {
       "user_id": "664888697505972258",
@@ -2498,7 +2809,8 @@
       "avatar_url": null,
       "message_count": 27,
       "voice_seconds": 50,
-      "joined_at": "2022-07-15T19:04:36.758000"
+      "joined_at": "2022-07-15T19:04:36.758000",
+      "in_server": false
     },
     {
       "user_id": "946851720271634513",
@@ -2506,7 +2818,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T19:13:21.938000"
+      "joined_at": "2022-07-15T19:13:21.938000",
+      "in_server": false
     },
     {
       "user_id": "645595219508592660",
@@ -2514,7 +2827,8 @@
       "avatar_url": null,
       "message_count": 29,
       "voice_seconds": 10,
-      "joined_at": "2022-07-15T19:19:34.997000"
+      "joined_at": "2022-07-15T19:19:34.997000",
+      "in_server": true
     },
     {
       "user_id": "777882324041203753",
@@ -2522,7 +2836,8 @@
       "avatar_url": null,
       "message_count": 99,
       "voice_seconds": 14804,
-      "joined_at": "2022-07-15T19:30:12.651000"
+      "joined_at": "2022-07-15T19:30:12.651000",
+      "in_server": false
     },
     {
       "user_id": "943858336993001542",
@@ -2530,7 +2845,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 25,
-      "joined_at": "2022-07-15T20:56:12.230000"
+      "joined_at": "2022-07-15T20:56:12.230000",
+      "in_server": false
     },
     {
       "user_id": "847173087971770368",
@@ -2538,7 +2854,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-15T23:14:27.923000"
+      "joined_at": "2022-07-15T23:14:27.923000",
+      "in_server": false
     },
     {
       "user_id": "551842560877002798",
@@ -2546,7 +2863,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 267,
-      "joined_at": "2022-07-15T23:03:13.216000"
+      "joined_at": "2022-07-15T23:03:13.216000",
+      "in_server": false
     },
     {
       "user_id": "991719641481236550",
@@ -2554,7 +2872,8 @@
       "avatar_url": null,
       "message_count": 3,
       "voice_seconds": 208,
-      "joined_at": "2022-07-15T23:08:33.234000"
+      "joined_at": "2022-07-15T23:08:33.234000",
+      "in_server": true
     },
     {
       "user_id": "660066771797278721",
@@ -2562,7 +2881,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-16T13:31:55.959000"
+      "joined_at": "2022-07-16T13:31:55.959000",
+      "in_server": false
     },
     {
       "user_id": "240450255538094091",
@@ -2570,7 +2890,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-16T13:32:00.965000"
+      "joined_at": "2022-07-16T13:32:00.965000",
+      "in_server": false
     },
     {
       "user_id": "972507971617689631",
@@ -2578,7 +2899,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1014,
-      "joined_at": "2022-07-16T14:06:21.853000"
+      "joined_at": "2022-07-16T14:06:21.853000",
+      "in_server": false
     },
     {
       "user_id": "997883006075293768",
@@ -2586,7 +2908,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 210,
-      "joined_at": "2022-07-16T15:13:17.734000"
+      "joined_at": "2022-07-16T15:13:17.734000",
+      "in_server": false
     },
     {
       "user_id": "997889688989880320",
@@ -2594,7 +2917,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-16T15:42:14.402000"
+      "joined_at": "2022-07-16T15:42:14.402000",
+      "in_server": false
     },
     {
       "user_id": "997890556321611827",
@@ -2602,7 +2926,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-07-16T15:46:49.452000"
+      "joined_at": "2022-07-16T15:46:49.452000",
+      "in_server": false
     },
     {
       "user_id": "673152485917196288",
@@ -2610,7 +2935,8 @@
       "avatar_url": null,
       "message_count": 4,
       "voice_seconds": 0,
-      "joined_at": "2022-07-17T15:57:24.886000"
+      "joined_at": "2022-07-17T15:57:24.886000",
+      "in_server": false
     },
     {
       "user_id": "777963571686014996",
@@ -2618,7 +2944,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2022-07-17T16:39:37.402000"
+      "joined_at": "2022-07-17T16:39:37.402000",
+      "in_server": false
     },
     {
       "user_id": "997895713931403315",
@@ -2626,7 +2953,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4611,
-      "joined_at": "2022-07-28T20:58:04.179000"
+      "joined_at": "2022-07-28T20:58:04.179000",
+      "in_server": false
     },
     {
       "user_id": "706496123786887239",
@@ -2634,7 +2962,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 0,
-      "joined_at": "2022-08-02T18:11:08.761000"
+      "joined_at": "2022-08-02T18:11:08.761000",
+      "in_server": true
     },
     {
       "user_id": "924700844128084038",
@@ -2642,7 +2971,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1927,
-      "joined_at": "2022-08-02T18:11:33.798000"
+      "joined_at": "2022-08-02T18:11:33.798000",
+      "in_server": false
     },
     {
       "user_id": "1004813963260858489",
@@ -2650,7 +2980,8 @@
       "avatar_url": null,
       "message_count": 1703,
       "voice_seconds": 271492,
-      "joined_at": "2022-08-04T19:07:55.686000"
+      "joined_at": "2022-08-04T19:07:55.686000",
+      "in_server": false
     },
     {
       "user_id": "995342436136128614",
@@ -2658,7 +2989,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 30,
-      "joined_at": "2022-08-11T17:55:19.093000"
+      "joined_at": "2022-08-11T17:55:19.093000",
+      "in_server": true
     },
     {
       "user_id": "794227574829482025",
@@ -2666,7 +2998,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 8964,
-      "joined_at": "2022-08-12T15:14:04.821000"
+      "joined_at": "2022-08-12T15:14:04.821000",
+      "in_server": false
     },
     {
       "user_id": "1010247564337086474",
@@ -2674,7 +3007,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-08-19T18:12:51.893000"
+      "joined_at": "2022-08-19T18:12:51.893000",
+      "in_server": true
     },
     {
       "user_id": "932299751557308537",
@@ -2682,7 +3016,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-08-21T14:43:28.885000"
+      "joined_at": "2022-08-21T14:43:28.885000",
+      "in_server": true
     },
     {
       "user_id": "893950482408673320",
@@ -2690,7 +3025,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-08-25T14:02:23.909000"
+      "joined_at": "2022-08-25T14:02:23.909000",
+      "in_server": true
     },
     {
       "user_id": "807987564689752095",
@@ -2698,7 +3034,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-08-28T10:39:35.430000"
+      "joined_at": "2022-08-28T10:39:35.430000",
+      "in_server": false
     },
     {
       "user_id": "1015949066867314729",
@@ -2706,7 +3043,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4714,
-      "joined_at": "2022-09-04T11:48:19.612000"
+      "joined_at": "2022-09-04T11:48:19.612000",
+      "in_server": false
     },
     {
       "user_id": "1017184642916417556",
@@ -2714,7 +3052,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 11111,
-      "joined_at": "2022-09-07T21:46:36.596000"
+      "joined_at": "2022-09-07T21:46:36.596000",
+      "in_server": false
     },
     {
       "user_id": "1006292123412336691",
@@ -2722,7 +3061,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-09-12T18:05:39.298000"
+      "joined_at": "2022-09-12T18:05:39.298000",
+      "in_server": false
     },
     {
       "user_id": "743553753071878347",
@@ -2730,7 +3070,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2022-09-17T07:59:35.588000"
+      "joined_at": "2022-09-17T07:59:35.588000",
+      "in_server": false
     },
     {
       "user_id": "952261585685073981",
@@ -2738,7 +3079,8 @@
       "avatar_url": null,
       "message_count": 153,
       "voice_seconds": 0,
-      "joined_at": "2022-09-17T18:30:06.473000"
+      "joined_at": "2022-09-17T18:30:06.473000",
+      "in_server": true
     },
     {
       "user_id": "1020700343287423016",
@@ -2746,7 +3088,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 35479,
-      "joined_at": "2022-09-22T14:29:51.911000"
+      "joined_at": "2022-09-22T14:29:51.911000",
+      "in_server": false
     },
     {
       "user_id": "1023676503218716692",
@@ -2754,7 +3097,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1998,
-      "joined_at": "2022-09-25T19:42:25.389000"
+      "joined_at": "2022-09-25T19:42:25.389000",
+      "in_server": false
     },
     {
       "user_id": "726855601405034566",
@@ -2762,7 +3106,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 140,
-      "joined_at": "2022-10-07T19:32:54.857000"
+      "joined_at": "2022-10-07T19:32:54.857000",
+      "in_server": false
     },
     {
       "user_id": "721080853416902697",
@@ -2770,7 +3115,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-08T13:48:37.305000"
+      "joined_at": "2022-10-08T13:48:37.305000",
+      "in_server": false
     },
     {
       "user_id": "883416964737945621",
@@ -2778,7 +3124,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1539,
-      "joined_at": "2022-10-08T15:59:18.145000"
+      "joined_at": "2022-10-08T15:59:18.145000",
+      "in_server": false
     },
     {
       "user_id": "912766355281969192",
@@ -2786,7 +3133,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1941,
-      "joined_at": "2022-10-10T16:34:59.575000"
+      "joined_at": "2022-10-10T16:34:59.575000",
+      "in_server": true
     },
     {
       "user_id": "1030134390321328158",
@@ -2794,7 +3142,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 2471,
-      "joined_at": "2022-10-13T15:14:58.923000"
+      "joined_at": "2022-10-13T15:14:58.923000",
+      "in_server": false
     },
     {
       "user_id": "963347894914674710",
@@ -2802,7 +3151,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-15T22:28:13.601000"
+      "joined_at": "2022-10-15T22:28:13.601000",
+      "in_server": false
     },
     {
       "user_id": "838842395524988988",
@@ -2810,7 +3160,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-18T20:03:20.161000"
+      "joined_at": "2022-10-18T20:03:20.161000",
+      "in_server": false
     },
     {
       "user_id": "1032603245392166922",
@@ -2818,7 +3169,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-20T10:58:39.670000"
+      "joined_at": "2022-10-20T10:58:39.670000",
+      "in_server": false
     },
     {
       "user_id": "997488544153096322",
@@ -2826,7 +3178,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 392,
-      "joined_at": "2022-10-22T13:45:40.357000"
+      "joined_at": "2022-10-22T13:45:40.357000",
+      "in_server": true
     },
     {
       "user_id": "268446350650114048",
@@ -2834,7 +3187,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-10-23T12:16:54.887000"
+      "joined_at": "2022-10-23T12:16:54.887000",
+      "in_server": false
     },
     {
       "user_id": "686158787283124236",
@@ -2842,7 +3196,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 0,
-      "joined_at": "2022-11-02T18:57:24.433000"
+      "joined_at": "2022-11-02T18:57:24.433000",
+      "in_server": true
     },
     {
       "user_id": "431115638019325954",
@@ -2850,7 +3205,8 @@
       "avatar_url": null,
       "message_count": 65,
       "voice_seconds": 0,
-      "joined_at": "2022-11-13T22:32:17.831000"
+      "joined_at": "2022-11-13T22:32:17.831000",
+      "in_server": false
     },
     {
       "user_id": "639853919702482976",
@@ -2858,7 +3214,8 @@
       "avatar_url": null,
       "message_count": 163,
       "voice_seconds": 56412,
-      "joined_at": "2022-11-22T21:24:59.442000"
+      "joined_at": "2022-11-22T21:24:59.442000",
+      "in_server": false
     },
     {
       "user_id": "846030665929719868",
@@ -2866,7 +3223,8 @@
       "avatar_url": null,
       "message_count": 3423,
       "voice_seconds": 642908,
-      "joined_at": "2022-12-02T18:49:43.915000"
+      "joined_at": "2022-12-02T18:49:43.915000",
+      "in_server": false
     },
     {
       "user_id": "610213612715376766",
@@ -2874,7 +3232,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2022-12-17T21:40:28.284000"
+      "joined_at": "2022-12-17T21:40:28.284000",
+      "in_server": false
     },
     {
       "user_id": "665541225280962561",
@@ -2882,7 +3241,8 @@
       "avatar_url": null,
       "message_count": 5,
       "voice_seconds": 0,
-      "joined_at": "2022-12-23T21:18:41.986000"
+      "joined_at": "2022-12-23T21:18:41.986000",
+      "in_server": false
     },
     {
       "user_id": "1011690301074714644",
@@ -2890,7 +3250,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 300,
-      "joined_at": "2023-01-05T16:42:54.287000"
+      "joined_at": "2023-01-05T16:42:54.287000",
+      "in_server": false
     },
     {
       "user_id": "305425404850733058",
@@ -2898,7 +3259,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-01-07T00:22:12.823000"
+      "joined_at": "2023-01-07T00:22:12.823000",
+      "in_server": false
     },
     {
       "user_id": "563742821111169038",
@@ -2906,7 +3268,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 4535,
-      "joined_at": "2023-01-09T15:06:35.614000"
+      "joined_at": "2023-01-09T15:06:35.614000",
+      "in_server": false
     },
     {
       "user_id": "1058436181345456158",
@@ -2914,7 +3277,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-01-10T17:31:18.850000"
+      "joined_at": "2023-01-10T17:31:18.850000",
+      "in_server": false
     },
     {
       "user_id": "699973818466173000",
@@ -2922,7 +3286,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 8452,
-      "joined_at": "2023-01-14T21:29:43.590000"
+      "joined_at": "2023-01-14T21:29:43.590000",
+      "in_server": false
     },
     {
       "user_id": "769831125006417931",
@@ -2930,7 +3295,8 @@
       "avatar_url": null,
       "message_count": 82,
       "voice_seconds": 64,
-      "joined_at": "2023-01-18T18:05:47.714000"
+      "joined_at": "2023-01-18T18:05:47.714000",
+      "in_server": false
     },
     {
       "user_id": "783042794930307073",
@@ -2938,7 +3304,8 @@
       "avatar_url": null,
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2023-01-19T16:15:01.598000"
+      "joined_at": "2023-01-19T16:15:01.598000",
+      "in_server": false
     },
     {
       "user_id": "882257230987157516",
@@ -2946,7 +3313,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 3092,
-      "joined_at": "2023-01-25T19:23:01.407000"
+      "joined_at": "2023-01-25T19:23:01.407000",
+      "in_server": false
     },
     {
       "user_id": "816026084101324840",
@@ -2954,7 +3322,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-01-25T19:52:58.101000"
+      "joined_at": "2023-01-25T19:52:58.101000",
+      "in_server": false
     },
     {
       "user_id": "1062656924161679380",
@@ -2962,7 +3331,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 6225,
-      "joined_at": "2023-01-29T18:54:30.836000"
+      "joined_at": "2023-01-29T18:54:30.836000",
+      "in_server": false
     },
     {
       "user_id": "691311174079217664",
@@ -2970,7 +3340,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-01-29T20:26:56.171000"
+      "joined_at": "2023-01-29T20:26:56.171000",
+      "in_server": false
     },
     {
       "user_id": "653662364167831562",
@@ -2978,7 +3349,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-01-29T20:51:04.856000"
+      "joined_at": "2023-01-29T20:51:04.856000",
+      "in_server": false
     },
     {
       "user_id": "535849807500017673",
@@ -2986,7 +3358,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 9,
-      "joined_at": "2023-02-02T13:12:55.128000"
+      "joined_at": "2023-02-02T13:12:55.128000",
+      "in_server": false
     },
     {
       "user_id": "1018888642132975756",
@@ -2994,7 +3367,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-02-22T14:31:18.414000"
+      "joined_at": "2023-02-22T14:31:18.414000",
+      "in_server": false
     },
     {
       "user_id": "985596429538054144",
@@ -3002,7 +3376,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-03-17T19:12:20.760000"
+      "joined_at": "2023-03-17T19:12:20.760000",
+      "in_server": false
     },
     {
       "user_id": "806453879394664449",
@@ -3010,7 +3385,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-04-12T10:39:33.725000"
+      "joined_at": "2023-04-12T10:39:33.725000",
+      "in_server": true
     },
     {
       "user_id": "1095660018063384608",
@@ -3018,7 +3394,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-04-12T10:46:28.850000"
+      "joined_at": "2023-04-12T10:46:28.850000",
+      "in_server": true
     },
     {
       "user_id": "799249589885599764",
@@ -3026,7 +3403,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 245093,
-      "joined_at": "2023-04-13T17:02:16.224000"
+      "joined_at": "2023-04-13T17:02:16.224000",
+      "in_server": false
     },
     {
       "user_id": "820350419871072336",
@@ -3034,7 +3412,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 1829,
-      "joined_at": "2023-04-29T19:19:01.818000"
+      "joined_at": "2023-04-29T19:19:01.818000",
+      "in_server": true
     },
     {
       "user_id": "988452519510433797",
@@ -3042,7 +3421,8 @@
       "avatar_url": null,
       "message_count": 2,
       "voice_seconds": 1500,
-      "joined_at": "2023-05-01T19:02:11.350000"
+      "joined_at": "2023-05-01T19:02:11.350000",
+      "in_server": false
     },
     {
       "user_id": "808317138007490590",
@@ -3050,7 +3430,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-05-16T16:14:28.459000"
+      "joined_at": "2023-05-16T16:14:28.459000",
+      "in_server": false
     },
     {
       "user_id": "539549394744377355",
@@ -3058,7 +3439,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-05-29T14:42:01.327000"
+      "joined_at": "2023-05-29T14:42:01.327000",
+      "in_server": true
     },
     {
       "user_id": "642251662437646346",
@@ -3066,7 +3448,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-06-24T20:08:15.788000"
+      "joined_at": "2023-06-24T20:08:15.788000",
+      "in_server": false
     },
     {
       "user_id": "1132287929495068743",
@@ -3074,7 +3457,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5954,
-      "joined_at": "2023-07-22T12:35:06.746000"
+      "joined_at": "2023-07-22T12:35:06.746000",
+      "in_server": true
     },
     {
       "user_id": "471589007701311492",
@@ -3082,7 +3466,8 @@
       "avatar_url": null,
       "message_count": 261,
       "voice_seconds": 0,
-      "joined_at": "2023-09-07T16:40:03.982000"
+      "joined_at": "2023-09-07T16:40:03.982000",
+      "in_server": false
     },
     {
       "user_id": "1136365184315830425",
@@ -3090,7 +3475,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-10-05T17:31:32.921000"
+      "joined_at": "2023-10-05T17:31:32.921000",
+      "in_server": false
     },
     {
       "user_id": "1165570509329670196",
@@ -3098,7 +3484,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-11-15T20:32:25.047000"
+      "joined_at": "2023-11-15T20:32:25.047000",
+      "in_server": false
     },
     {
       "user_id": "1186263463287345227",
@@ -3106,7 +3493,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 30,
-      "joined_at": "2023-12-18T11:13:40.080000"
+      "joined_at": "2023-12-18T11:13:40.080000",
+      "in_server": true
     },
     {
       "user_id": "591316629397176350",
@@ -3114,7 +3502,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2023-12-22T22:27:18.316000"
+      "joined_at": "2023-12-22T22:27:18.316000",
+      "in_server": false
     },
     {
       "user_id": "1189897647117582398",
@@ -3122,7 +3511,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5,
-      "joined_at": "2023-12-28T14:58:09.588000"
+      "joined_at": "2023-12-28T14:58:09.588000",
+      "in_server": false
     },
     {
       "user_id": "659821350151520307",
@@ -3130,7 +3520,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2024-01-03T17:25:07.364000"
+      "joined_at": "2024-01-03T17:25:07.364000",
+      "in_server": false
     },
     {
       "user_id": "481154068874657803",
@@ -3138,7 +3529,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2024-01-06T14:00:11.907000"
+      "joined_at": "2024-01-06T14:00:11.907000",
+      "in_server": false
     },
     {
       "user_id": "1260502921204994099",
@@ -3146,7 +3538,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2024-07-12T01:36:30.678000"
+      "joined_at": "2024-07-12T01:36:30.678000",
+      "in_server": false
     },
     {
       "user_id": "437296056376754176",
@@ -3154,7 +3547,8 @@
       "avatar_url": null,
       "message_count": 11,
       "voice_seconds": 0,
-      "joined_at": "2024-10-30T20:46:22.250000"
+      "joined_at": "2024-10-30T20:46:22.250000",
+      "in_server": true
     },
     {
       "user_id": "890977560098377728",
@@ -3162,7 +3556,8 @@
       "avatar_url": null,
       "message_count": 3,
       "voice_seconds": 0,
-      "joined_at": "2024-11-03T16:43:58.769000"
+      "joined_at": "2024-11-03T16:43:58.769000",
+      "in_server": false
     },
     {
       "user_id": "347038237857939477",
@@ -3170,7 +3565,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2024-12-14T23:15:03.444000"
+      "joined_at": "2024-12-14T23:15:03.444000",
+      "in_server": true
     },
     {
       "user_id": "800313353548464130",
@@ -3178,7 +3574,8 @@
       "avatar_url": null,
       "message_count": 8,
       "voice_seconds": 4,
-      "joined_at": "2025-01-01T11:04:44.904000"
+      "joined_at": "2025-01-01T11:04:44.904000",
+      "in_server": false
     },
     {
       "user_id": "1323971342261026819",
@@ -3186,7 +3583,8 @@
       "avatar_url": null,
       "message_count": 7,
       "voice_seconds": 5,
-      "joined_at": "2025-01-01T11:15:34.970000"
+      "joined_at": "2025-01-01T11:15:34.970000",
+      "in_server": false
     },
     {
       "user_id": "831825530399490128",
@@ -3194,7 +3592,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-02-01T18:48:49.001000"
+      "joined_at": "2025-02-01T18:48:49.001000",
+      "in_server": false
     },
     {
       "user_id": "1251296541805772803",
@@ -3202,7 +3601,8 @@
       "avatar_url": null,
       "message_count": 5,
       "voice_seconds": 0,
-      "joined_at": "2025-05-01T18:20:14.044000"
+      "joined_at": "2025-05-01T18:20:14.044000",
+      "in_server": false
     },
     {
       "user_id": "311152824241225728",
@@ -3210,7 +3610,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-06-08T14:07:40.890000"
+      "joined_at": "2025-06-08T14:07:40.890000",
+      "in_server": true
     },
     {
       "user_id": "436550762680811520",
@@ -3218,7 +3619,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 6997,
-      "joined_at": "2025-06-15T16:10:05.242000"
+      "joined_at": "2025-06-15T16:10:05.242000",
+      "in_server": true
     },
     {
       "user_id": "948882249221308426",
@@ -3226,7 +3628,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-08-29T10:42:04.553000"
+      "joined_at": "2025-08-29T10:42:04.553000",
+      "in_server": false
     },
     {
       "user_id": "909165880343154738",
@@ -3234,7 +3637,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-09-21T11:11:48.329000"
+      "joined_at": "2025-09-21T11:11:48.329000",
+      "in_server": false
     },
     {
       "user_id": "1223675309111640128",
@@ -3242,7 +3646,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2025-10-01T18:58:40.902000"
+      "joined_at": "2025-10-01T18:58:40.902000",
+      "in_server": false
     },
     {
       "user_id": "1424854574476296274",
@@ -3250,7 +3655,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 26594,
-      "joined_at": "2025-10-11T19:09:08.431000"
+      "joined_at": "2025-10-11T19:09:08.431000",
+      "in_server": false
     },
     {
       "user_id": "1000712791214272552",
@@ -3258,7 +3664,8 @@
       "avatar_url": null,
       "message_count": 122,
       "voice_seconds": 14329,
-      "joined_at": "2025-10-13T19:01:11.661000"
+      "joined_at": "2025-10-13T19:01:11.661000",
+      "in_server": false
     },
     {
       "user_id": "1447648175908196487",
@@ -3266,7 +3673,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 12500,
-      "joined_at": "2026-01-02T18:49:22.443000"
+      "joined_at": "2026-01-02T18:49:22.443000",
+      "in_server": false
     },
     {
       "user_id": "716315994691469353",
@@ -3274,7 +3682,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 5532,
-      "joined_at": "2026-02-01T19:51:45.941000"
+      "joined_at": "2026-02-01T19:51:45.941000",
+      "in_server": false
     },
     {
       "user_id": "569788411053867014",
@@ -3282,7 +3691,8 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-02-01T20:13:41.662000"
+      "joined_at": "2026-02-01T20:13:41.662000",
+      "in_server": false
     },
     {
       "user_id": "376714709136572427",
@@ -3290,15 +3700,17 @@
       "avatar_url": null,
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-02-05T10:25:59.339000"
+      "joined_at": "2026-02-05T10:25:59.339000",
+      "in_server": false
     },
     {
       "user_id": "1243630132015665176",
       "username": "4my5unrise",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1243630132015665176/65433ee5883fac0d77a5f76834efae72.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1243630132015665176/79ef7aafd05ce5eab4b922e745c39e3a.png?size=1024",
       "message_count": 4,
       "voice_seconds": 2841,
-      "joined_at": "2026-10-09T21:10:09.863000"
+      "joined_at": "2026-10-09T21:10:09.863000",
+      "in_server": true
     },
     {
       "user_id": "1395441373603168388",
@@ -3306,7 +3718,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1395441373603168388/dda9f7b88bdd8eb39e85c619534a7609.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-10-25T14:13:50.928000"
+      "joined_at": "2026-10-25T14:13:50.928000",
+      "in_server": true
     },
     {
       "user_id": "795396883295240192",
@@ -3314,15 +3727,17 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/795396883295240192/5e0441f563673b087760d92146a0d86f.png?size=1024",
       "message_count": 0,
       "voice_seconds": 4726,
-      "joined_at": "2026-10-25T18:42:07.771000"
+      "joined_at": "2026-10-25T18:42:07.771000",
+      "in_server": true
     },
     {
       "user_id": "502847711066849292",
       "username": "sellibelli",
-      "avatar_url": "https://cdn.discordapp.com/avatars/502847711066849292/e430e66fb9c39ce670be905dd3ae017f.png?size=1024",
+      "avatar_url": "https://cdn.discordapp.com/avatars/502847711066849292/f2aa70a1ab34ba1818dc3fd8a3c3ff75.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2026-10-28T19:48:36.825785"
+      "joined_at": "2026-10-28T19:48:36.825785",
+      "in_server": true
     },
     {
       "user_id": "1467244308808859915",
@@ -3330,7 +3745,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1467244308808859915/04952f890912af6983ff5780ba46122e.png?size=1024",
       "message_count": 0,
       "voice_seconds": 0,
-      "joined_at": "2026-10-30T18:50:53.827702"
+      "joined_at": "2026-10-30T18:50:53.827702",
+      "in_server": false
     },
     {
       "user_id": "1438927828602065027",
@@ -3338,7 +3754,8 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1438927828602065027/58d1a68106f5031af362a7bbf876bcb8.png?size=1024",
       "message_count": 1,
       "voice_seconds": 0,
-      "joined_at": "2026-11-14T14:26:49.528989"
+      "joined_at": "2026-11-14T14:26:49.528989",
+      "in_server": true
     }
   ],
   "member_events": [
