@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:00:00.128652Z",
+  "generated_at": "2026-12-01T00:00:00.088609Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -92712,6 +92712,34 @@
       "joined_at": "2026-11-29T17:05:37.360410",
       "left_at": "2026-11-29T17:10:35.826623",
       "duration_seconds": 298
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-11-30T16:56:16.707185",
+      "left_at": "2026-11-30T19:01:55.810129",
+      "duration_seconds": 7539
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Administration",
+      "joined_at": "2026-11-30T17:22:38.908661",
+      "left_at": "2026-11-30T18:35:10.443143",
+      "duration_seconds": 4351
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Administration",
+      "joined_at": "2026-11-30T18:35:10.443143",
+      "left_at": "2026-11-30T18:37:51.854818",
+      "duration_seconds": 161
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Administration",
+      "joined_at": "2026-11-30T18:37:51.854818",
+      "left_at": "2026-11-30T19:01:49.925998",
+      "duration_seconds": 1438
     }
   ]
 }
