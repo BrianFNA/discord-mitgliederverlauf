@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T12:00:00.120125Z",
-  "total_messages": 220502,
+  "generated_at": "2026-12-03T18:00:00.057222Z",
+  "total_messages": 220538,
   "total_voice_seconds": 40767239,
   "member_count": 417,
   "users": [
@@ -422,7 +422,7 @@
       "user_id": "789585087477710858",
       "username": "ellen2511",
       "avatar_url": "https://cdn.discordapp.com/avatars/789585087477710858/71f4825b037719d8bf6acd2330faaa1c.png?size=1024",
-      "message_count": 54208,
+      "message_count": 54211,
       "voice_seconds": 2384852,
       "joined_at": "2021-10-10T10:15:10.993000",
       "in_server": true
@@ -665,7 +665,7 @@
       "user_id": "694171652732485663",
       "username": "orpheluena",
       "avatar_url": "https://cdn.discordapp.com/avatars/694171652732485663/5d762ac61f0db6d153ddda2a5f5eaccd.png?size=1024",
-      "message_count": 9872,
+      "message_count": 9890,
       "voice_seconds": 1163828,
       "joined_at": "2021-10-03T10:44:03.492000",
       "in_server": true
@@ -971,7 +971,7 @@
       "user_id": "507227222902571008",
       "username": "brian_fna",
       "avatar_url": "https://cdn.discordapp.com/avatars/507227222902571008/5cafcd98e7b4c43778e765c17ade9ed8.png?size=1024",
-      "message_count": 24251,
+      "message_count": 24266,
       "voice_seconds": 6206944,
       "joined_at": "2021-09-12T09:39:37.773000",
       "in_server": true
