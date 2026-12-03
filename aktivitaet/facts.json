@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:00:02.388056Z",
+  "generated_at": "2026-12-03T06:00:02.469227Z",
   "facts": [
     {
       "id": "msg_user_day",
@@ -507,7 +507,7 @@
               "#5",
               "brian_fna",
               "47",
-              "24.246"
+              "24.247"
             ]
           },
           {
@@ -674,7 +674,7 @@
       "category": "messages",
       "title": "Beliebtester Text-Channel",
       "value": "#community-chat",
-      "detail": "173.402 Nachrichten (78,6 % aller Nachrichten)",
+      "detail": "173.403 Nachrichten (78,6 % aller Nachrichten)",
       "user_id": null,
       "more": {
         "head": [
@@ -690,7 +690,7 @@
             "c": [
               "#1",
               "#community-chat",
-              "173.402",
+              "173.403",
               "78,6 %",
               "163"
             ]
@@ -794,7 +794,7 @@
       "category": "messages",
       "title": "Frühaufsteher",
       "value": "brian_fna",
-      "detail": "1.321 Nachrichten zwischen 5 und 8 Uhr",
+      "detail": "1.322 Nachrichten zwischen 5 und 8 Uhr",
       "user_id": "507227222902571008",
       "more": {
         "head": [
@@ -809,8 +809,8 @@
             "c": [
               "#1",
               "brian_fna",
-              "1.321",
-              "5,4 %"
+              "1.322",
+              "5,5 %"
             ]
           },
           {
