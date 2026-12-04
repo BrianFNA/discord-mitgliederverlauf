@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:00:02.446677Z",
+  "generated_at": "2026-12-04T18:00:02.368419Z",
   "facts": [
     {
       "id": "msg_user_day",
@@ -507,7 +507,7 @@
               "#5",
               "brian_fna",
               "47",
-              "24.270"
+              "24.276"
             ]
           },
           {
@@ -644,7 +644,7 @@
               "#8",
               "letstim04",
               "20",
-              "3.069"
+              "3.075"
             ]
           },
           {
@@ -720,7 +720,7 @@
             "c": [
               "#4",
               "#zitate",
-              "9.093",
+              "9.097",
               "4,1 %",
               "71"
             ]
@@ -1013,7 +1013,7 @@
       "category": "messages",
       "title": "Überall unterwegs",
       "value": "brian_fna",
-      "detail": "hat in 33 verschiedenen Text-Channels geschrieben",
+      "detail": "hat in 34 verschiedenen Text-Channels geschrieben",
       "user_id": "507227222902571008",
       "more": {
         "head": [
@@ -1028,7 +1028,7 @@
             "c": [
               "#1",
               "brian_fna",
-              "33",
+              "34",
               "#community-chat"
             ]
           },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:00:00.170817Z",
+  "generated_at": "2026-12-04T18:00:00.092461Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -92761,6 +92761,111 @@
       "joined_at": "2026-12-01T16:40:09.366194",
       "left_at": "2026-12-01T17:45:40.701293",
       "duration_seconds": 3931
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T13:46:58.184623",
+      "left_at": "2026-12-04T17:29:07.465373",
+      "duration_seconds": 13329
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T13:48:21.005148",
+      "left_at": "2026-12-04T15:04:12.610465",
+      "duration_seconds": 4551
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T15:04:12.610465",
+      "left_at": "2026-12-04T16:08:03.938559",
+      "duration_seconds": 3831
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:05:29.139671",
+      "left_at": "2026-12-04T16:09:38.983308",
+      "duration_seconds": 249
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:08:03.938559",
+      "left_at": "2026-12-04T16:17:21.380303",
+      "duration_seconds": 557
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:09:38.983308",
+      "left_at": "2026-12-04T16:35:02.259773",
+      "duration_seconds": 1523
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:17:21.380303",
+      "left_at": "2026-12-04T16:31:56.581447",
+      "duration_seconds": 875
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:31:56.581447",
+      "left_at": "2026-12-04T16:32:32.149936",
+      "duration_seconds": 35
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:32:32.149936",
+      "left_at": "2026-12-04T17:15:36.905382",
+      "duration_seconds": 2584
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:35:02.259773",
+      "left_at": "2026-12-04T16:45:27.453066",
+      "duration_seconds": 625
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:45:27.453066",
+      "left_at": "2026-12-04T16:52:22.499083",
+      "duration_seconds": 415
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T16:52:22.499083",
+      "left_at": "2026-12-04T17:20:56.604021",
+      "duration_seconds": 1714
+    },
+    {
+      "user_id": "694171652732485663",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T17:05:10.962949",
+      "left_at": "2026-12-04T17:17:45.141967",
+      "duration_seconds": 754
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T17:20:56.604021",
+      "left_at": "2026-12-04T17:27:57.939222",
+      "duration_seconds": 421
+    },
+    {
+      "user_id": "760836402807570504",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-04T17:27:57.939222",
+      "left_at": "2026-12-04T17:29:08.543548",
+      "duration_seconds": 70
     }
   ]
 }
