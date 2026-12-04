@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:00:02.423829Z",
+  "generated_at": "2026-12-04T12:00:02.446677Z",
   "facts": [
     {
       "id": "msg_user_day",
@@ -498,7 +498,7 @@
               "#4",
               "the_nugnu",
               "64",
-              "590"
+              "592"
             ]
           },
           {
@@ -507,7 +507,7 @@
               "#5",
               "brian_fna",
               "47",
-              "24.266"
+              "24.270"
             ]
           },
           {
@@ -674,7 +674,7 @@
       "category": "messages",
       "title": "Beliebtester Text-Channel",
       "value": "#community-chat",
-      "detail": "173.450 Nachrichten (78,6 % aller Nachrichten)",
+      "detail": "173.463 Nachrichten (78,6 % aller Nachrichten)",
       "user_id": null,
       "more": {
         "head": [
@@ -690,7 +690,7 @@
             "c": [
               "#1",
               "#community-chat",
-              "173.450",
+              "173.463",
               "78,6 %",
               "163"
             ]
@@ -720,7 +720,7 @@
             "c": [
               "#4",
               "#zitate",
-              "9.092",
+              "9.093",
               "4,1 %",
               "71"
             ]
