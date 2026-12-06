@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:00:00.132317Z",
+  "generated_at": "2026-12-06T18:00:00.040073Z",
   "total_messages": 220632,
   "total_voice_seconds": 40798772,
   "member_count": 417,
@@ -191,7 +191,7 @@
       "message_count": 43,
       "voice_seconds": 0,
       "joined_at": "2022-02-04T23:18:43.240000",
-      "in_server": true
+      "in_server": false
     },
     {
       "user_id": "937777908347437067",
@@ -7603,6 +7603,11 @@
       "username": "red_panda_0811",
       "event_type": "join",
       "timestamp": "2026-11-14T14:26:49.528989"
+    },
+    {
+      "username": "gekopfter",
+      "event_type": "leave",
+      "timestamp": "2026-12-06T13:04:34.505953"
     }
   ]
 }
