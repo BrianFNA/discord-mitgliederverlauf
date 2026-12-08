@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:00.146683Z",
+  "generated_at": "2026-12-08T00:00:00.131858Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -92866,6 +92866,13 @@
       "joined_at": "2026-12-04T17:27:57.939222",
       "left_at": "2026-12-04T17:29:08.543548",
       "duration_seconds": 70
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-07T20:13:14.371528",
+      "left_at": "2026-12-07T20:35:24.965372",
+      "duration_seconds": 1330
     }
   ]
 }
