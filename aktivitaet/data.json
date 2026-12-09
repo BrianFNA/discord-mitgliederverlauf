@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:00:00.086960Z",
-  "total_messages": 220636,
+  "generated_at": "2026-12-09T00:00:00.073176Z",
+  "total_messages": 220665,
   "total_voice_seconds": 40800102,
   "member_count": 417,
   "users": [
@@ -143,7 +143,7 @@
       "user_id": "965230328845303870",
       "username": "geschlafener",
       "avatar_url": "https://cdn.discordapp.com/avatars/965230328845303870/a44e5b24b7772923b709bce3ebe99aa1.png?size=1024",
-      "message_count": 38,
+      "message_count": 39,
       "voice_seconds": 59417,
       "joined_at": "2022-08-24T11:51:49.882000",
       "in_server": true
@@ -161,7 +161,7 @@
       "user_id": "952547173919236126",
       "username": "schnabus_kadsi",
       "avatar_url": "https://cdn.discordapp.com/avatars/952547173919236126/8dd04f89aca03736f7db16da75455ee5.png?size=1024",
-      "message_count": 2436,
+      "message_count": 2438,
       "voice_seconds": 2566127,
       "joined_at": "2022-03-13T13:43:18.784000",
       "in_server": true
@@ -620,7 +620,7 @@
       "user_id": "710581165660307478",
       "username": "ichbineinalienkeinmensch",
       "avatar_url": "https://cdn.discordapp.com/avatars/710581165660307478/c09806b71bcb694cf15497c9f6d5804e.png?size=1024",
-      "message_count": 7898,
+      "message_count": 7903,
       "voice_seconds": 4959706,
       "joined_at": "2021-10-07T15:45:08.894000",
       "in_server": true
@@ -665,7 +665,7 @@
       "user_id": "694171652732485663",
       "username": "orpheluena",
       "avatar_url": "https://cdn.discordapp.com/avatars/694171652732485663/5d762ac61f0db6d153ddda2a5f5eaccd.png?size=1024",
-      "message_count": 9897,
+      "message_count": 9900,
       "voice_seconds": 1164582,
       "joined_at": "2021-10-03T10:44:03.492000",
       "in_server": true
@@ -971,7 +971,7 @@
       "user_id": "507227222902571008",
       "username": "brian_fna",
       "avatar_url": "https://cdn.discordapp.com/avatars/507227222902571008/5cafcd98e7b4c43778e765c17ade9ed8.png?size=1024",
-      "message_count": 24306,
+      "message_count": 24320,
       "voice_seconds": 6221603,
       "joined_at": "2021-09-12T09:39:37.773000",
       "in_server": true
@@ -1133,7 +1133,7 @@
       "user_id": "324609725134012418",
       "username": "the_nugnu",
       "avatar_url": "https://cdn.discordapp.com/avatars/324609725134012418/ef5571c786ba3f87a4afb6f77a3496e8.png?size=1024",
-      "message_count": 599,
+      "message_count": 603,
       "voice_seconds": 13131,
       "joined_at": "2023-12-12T05:35:59.089000",
       "in_server": true
