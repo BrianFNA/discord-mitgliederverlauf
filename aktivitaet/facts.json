@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:00:02.372558Z",
+  "generated_at": "2026-12-14T00:00:02.448722Z",
   "facts": [
     {
       "id": "msg_user_day",
@@ -674,7 +674,7 @@
       "category": "messages",
       "title": "Beliebtester Text-Channel",
       "value": "#community-chat",
-      "detail": "173.552 Nachrichten (78,6 % aller Nachrichten)",
+      "detail": "173.553 Nachrichten (78,6 % aller Nachrichten)",
       "user_id": null,
       "more": {
         "head": [
@@ -690,7 +690,7 @@
             "c": [
               "#1",
               "#community-chat",
-              "173.552",
+              "173.553",
               "78,6 %",
               "163"
             ]
