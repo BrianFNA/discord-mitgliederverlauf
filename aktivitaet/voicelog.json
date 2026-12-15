@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:00:00.136446Z",
+  "generated_at": "2026-12-15T00:00:00.150552Z",
   "users": {
     "1515734202862145660": {
       "username": "daveskoinagawgas_63768",
@@ -43,7 +43,7 @@
     },
     "1079715112551727144": {
       "username": "chefinselina",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/5df4e56e2b9a00dbeaa979ed1c521141.png?size=1024"
+      "avatar_url": "https://cdn.discordapp.com/avatars/1079715112551727144/d1dfdbb568a55c51dc19c8fc578d05b0.png?size=1024"
     },
     "996901520530477196": {
       "username": "lea269",
@@ -92873,6 +92873,132 @@
       "joined_at": "2026-12-07T20:13:14.371528",
       "left_at": "2026-12-07T20:35:24.965372",
       "duration_seconds": 1330
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T18:27:59.357818",
+      "left_at": "2026-12-14T19:36:00.503472",
+      "duration_seconds": 4081
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T18:56:12.389476",
+      "left_at": "2026-12-14T18:57:38.148597",
+      "duration_seconds": 85
+    },
+    {
+      "user_id": "789585087477710858",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T18:57:38.148597",
+      "left_at": "2026-12-14T20:15:31.092978",
+      "duration_seconds": 4672
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:36:00.503472",
+      "left_at": "2026-12-14T19:41:15.568191",
+      "duration_seconds": 315
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-14T19:37:51.795766",
+      "left_at": "2026-12-14T19:37:55.241308",
+      "duration_seconds": 3
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Laberecke 1",
+      "joined_at": "2026-12-14T19:37:55.241308",
+      "left_at": "2026-12-14T19:38:41.499197",
+      "duration_seconds": 46
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:38:41.499197",
+      "left_at": "2026-12-14T19:40:43.705566",
+      "duration_seconds": 122
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:40:43.705566",
+      "left_at": "2026-12-14T19:48:05.114105",
+      "duration_seconds": 441
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:41:15.568191",
+      "left_at": "2026-12-14T19:41:24.958933",
+      "duration_seconds": 9
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:41:24.958933",
+      "left_at": "2026-12-14T19:43:16.112434",
+      "duration_seconds": 111
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:43:16.112434",
+      "left_at": "2026-12-14T19:43:37.894294",
+      "duration_seconds": 21
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:43:37.894294",
+      "left_at": "2026-12-14T19:46:28.395602",
+      "duration_seconds": 170
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:46:28.395602",
+      "left_at": "2026-12-14T19:46:35.027466",
+      "duration_seconds": 6
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:46:35.027466",
+      "left_at": "2026-12-14T19:47:38.570123",
+      "duration_seconds": 63
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:47:38.570123",
+      "left_at": "2026-12-14T19:48:42.684191",
+      "duration_seconds": 64
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:48:05.114105",
+      "left_at": "2026-12-14T19:48:06.724240",
+      "duration_seconds": 1
+    },
+    {
+      "user_id": "1079715112551727144",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:48:06.724240",
+      "left_at": "2026-12-14T20:15:33.012895",
+      "duration_seconds": 1646
+    },
+    {
+      "user_id": "507227222902571008",
+      "channel_name": "Administration",
+      "joined_at": "2026-12-14T19:48:42.684191",
+      "left_at": "2026-12-14T20:14:32.491401",
+      "duration_seconds": 1549
     }
   ]
 }
